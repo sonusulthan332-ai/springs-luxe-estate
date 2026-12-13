@@ -3,35 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Springs Luxe Estate | H Holding Real Estate</title>
-<meta name="claude:search" content="Project launch page for Springs Luxe Estate, a luxury villa community by H Holding Real Estate in Dubai, built in the style of a major Dubai developer's project page. Visitors see a full-screen hero, key facts, a project film banner, a brochure gallery, an amenities carousel, a drive-time location timeline, a community panel, FAQs and an enquiry form, with a pinned enquire bar. White and charcoal with warm sand accents and wide uppercase headings.">
+<title>H Holding Real Estate | Properties for sale in Dubai</title>
+<meta name="claude:search" content="Website for H Holding Real Estate presenting properties for sale in Dubai: the Pulse Jaddaf Hotel, a 101-room 4-star hotel in Al Jaddaf, and Bay Gate Tower, a 54-storey Grade A office tower in Business Bay, plus the Springs Luxe Estate villa concept. Each property has its own page with photos, key facts, amenities, investment details, location and an enquiry form. Styled like a major Dubai developer's site in white and charcoal with wide uppercase headings.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23222%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27sans-serif%27%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@300;400;500;600&family=Roboto:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
 <style>
-/* VOICE: major Dubai developer project page, quiet luxury
-   IDEA: off-plan launch page: hero, facts, film, brochure, amenities, drive times, community, FAQ, enquiry
-   PICTURE: client's own photography in rounded frames and full-bleed bands
-   COLOUR and TYPE: #222 charcoal on white, warm greys, sand wash #d8ccb6, gold #b89b6a; Lexend Exa wide caps + Roboto
+/* VOICE: major Dubai developer site, quiet luxury, real facts
+   IDEA: developer portfolio: home with properties, one launch-style page per property
+   PICTURE: full-bleed property photography, rounded frames
+   COLOUR and TYPE: #222 charcoal on white, warm greys, sand wash, gold #b89b6a; Lexend Exa wide caps + Roboto
    LAYOUT: black top bar, glass nav, pinned enquire pill, centred section titles */
-:root{color-scheme:light;--ink:#222;--ink2:#4e4d4b;--mute:#82807d;--line:#e7e6e5;--line2:#cdcccb;--sand:#d8ccb6;--gold:#b89b6a;--beige:#e8dcc0;--wide:'Lexend Exa',system-ui,sans-serif;--body:'Roboto',system-ui,sans-serif}
+:root{color-scheme:light;--ink:#222;--ink2:#4e4d4b;--mute:#82807d;--line:#e7e6e5;--line2:#cdcccb;--gold:#b89b6a;--beige:#e8dcc0;--wide:'Lexend Exa',system-ui,sans-serif;--body:'Roboto',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:#fff;color:var(--ink);font:400 16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}svg{flex:none}body.lock{overflow:hidden}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+img{display:block;max-width:100%}svg{flex:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+body.lock{overflow:hidden}
 .wrap{max-width:1280px;margin:0 auto;padding:0 max(4vw,20px)}
 .t{font-family:var(--wide);font-weight:400;text-transform:uppercase;letter-spacing:.1em;line-height:1.2;text-wrap:balance}
 .st{font-size:clamp(24px,2.6vw,34px);text-align:center}
 .lbl{font-family:var(--wide);font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 32px;border-radius:80px;font:500 12px/1 var(--wide);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;transition:background .3s,color .3s,border-color .3s}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 32px;border-radius:80px;font:500 12px/1 var(--wide);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;transition:background .3s,color .3s,border-color .3s;white-space:nowrap}
 .pill.w{background:#fff;color:var(--ink)}.pill.w:hover{background:var(--ink);color:#fff}
 .pill.k{background:var(--ink);color:#fff}.pill.k:hover{background:#000}
 .pill.o{border-color:var(--ink);background:transparent}.pill.o:hover{background:var(--ink);color:#fff}
+.pill.ow{border-color:#fff;color:#fff;background:transparent}.pill.ow:hover{background:#fff;color:var(--ink)}
 .circ{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);display:inline-grid;place-items:center}
 .circ svg{width:18px;height:18px}
+.note{font-size:12px;color:var(--mute);margin-top:10px}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.view{display:none}.view.on{display:block}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -42,281 +46,202 @@ img{display:block;max-width:100%}svg{flex:none}body.lock{overflow:hidden}a{color
 .bar .in{display:flex;justify-content:space-between;align-items:center;height:100%;max-width:1600px;margin:0 auto;padding:0 max(1.6vw,14px)}
 .bar .l,.bar .r{display:flex;gap:18px;align-items:center}
 .bar a{display:flex;gap:7px;align-items:center}.bar svg{width:14px;height:14px}
-.nav{position:fixed;top:22px;left:0;right:0;z-index:55;color:#fff;background:linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,.18));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background .35s,color .35s,box-shadow .35s}
+.nav{position:fixed;top:22px;left:0;right:0;z-index:55;color:#fff;background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.18));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background .35s,color .35s,box-shadow .35s}
 .nav.s{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
 .nav .in{display:flex;align-items:center;gap:34px;height:48px;max-width:1600px;margin:0 auto;padding:0 max(1.6vw,14px)}
 .logo{font-family:var(--wide);font-weight:600;font-size:17px;letter-spacing:.14em;white-space:nowrap}
 .logo small{font-weight:400;font-size:9px;letter-spacing:.2em;margin-left:8px;opacity:.75}
 .nav ul{display:flex;gap:26px;list-style:none;padding:0;font-size:14px}
-.nav ul a{opacity:.92}.nav ul a:hover{opacity:1}
+.nav ul a{opacity:.9;padding:12px 0;position:relative}.nav ul a:hover,.nav ul a.cur{opacity:1}
+.nav ul a.cur::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:currentColor}
 .nav .r{margin-left:auto;display:flex;gap:18px;align-items:center;font-size:14px}
 .nav .r svg{width:19px;height:19px}
 .burg{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer}.burg i{display:block;width:22px;height:1.5px;background:currentColor;margin:5px auto}
-@media(max-width:900px){.nav ul,.bar .l,.bar .hide,.hm{display:none}.nav .in{gap:16px}.logo small{font-size:8px;margin-left:6px}.burg{display:block}.bar .in{justify-content:flex-end}}
-.mm{position:fixed;inset:0;z-index:70;background:#fff;color:var(--ink);padding:90px 24px 30px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .45s cubic-bezier(.7,0,.2,1)}
+@media(max-width:1000px){.nav ul,.bar .l,.bar .hide,.hm{display:none}.burg{display:block}.bar .in{justify-content:flex-end}.nav .in{gap:16px}.logo small{font-size:8px;margin-left:6px}}
+.mm{position:fixed;inset:0;z-index:70;background:#fff;color:var(--ink);padding:90px 24px 30px;display:flex;flex-direction:column;overflow-y:auto;transform:translateX(100%);transition:transform .45s cubic-bezier(.7,0,.2,1)}
 .mm.o{transform:none}
-.mm a{font-family:var(--wide);font-size:17px;letter-spacing:.1em;text-transform:uppercase;padding:16px 0;border-bottom:1px solid var(--line)}
+.mm a{font-family:var(--wide);font-size:16px;letter-spacing:.1em;text-transform:uppercase;padding:16px 0;border-bottom:1px solid var(--line)}
 .mm .x{position:absolute;top:24px;right:16px;width:44px;height:44px;background:none;border:0;font-size:30px;font-weight:300;cursor:pointer}
+.mm .ct{margin-top:auto;padding-top:30px;font-size:14px;color:var(--ink2);display:grid;gap:6px}
 </style>
 <div class="bar"><div class="in">
   <div class="l"><span>Language: EN</span><span>Preferences: AED / Imperial</span></div>
   <div class="r">
-    <a href="#enquire"><span class="hide">WhatsApp</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2.5 2.5 4.6 5 5l1.2-1.3 2 1-.5 1.5c-3.6.3-8.6-4.7-8.3-8.3L10 7l1 2z"/></svg></a>
-    <a href="#enquire"><span class="hide">Call us</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
-    <a href="#enquire"><span class="hide">Get in touch</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></a>
-    <a href="#enquire"><span class="hide">Schedule call</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></a>
+    <a href="https://wa.me/971502315976"><span class="hide">WhatsApp</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2.5 2.5 4.6 5 5l1.2-1.3 2 1-.5 1.5c-3.6.3-8.6-4.7-8.3-8.3L10 7l1 2z"/></svg></a>
+    <a href="tel:+971502315976"><span class="hide">Call us</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+    <a href="#" data-go="enquire"><span class="hide">Get in touch</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></a>
+    <a href="#" data-go="enquire"><span class="hide">Schedule a viewing</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></a>
   </div>
 </div></div>
 <header class="nav" id="nav"><div class="in">
-  <a class="logo" href="#top">H HOLDING<small>REAL ESTATE</small></a>
-  <ul><li><a href="#project">Browse Properties</a></li><li><a href="#about">About H Holding</a></li><li><a href="#amenities">Amenities</a></li><li><a href="#location">Location</a></li></ul>
-  <div class="r"><a href="#enquire" style="display:flex;gap:10px;align-items:center"><span class="hm">Search</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></a><a href="#enquire" aria-label="Saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></a><button class="burg" id="burg" aria-label="Open menu"><i></i><i></i><i></i></button></div>
+  <a class="logo" href="#home">H HOLDING<small>REAL ESTATE</small></a>
+  <ul>
+    <li><a href="#pulse-jaddaf-hotel" data-v="pulse-jaddaf-hotel">Pulse Jaddaf Hotel</a></li>
+    <li><a href="#bay-gate-tower" data-v="bay-gate-tower">Bay Gate Tower</a></li>
+    <li><a href="#springs-luxe-estate" data-v="springs-luxe-estate">Springs Luxe</a></li>
+    <li><a href="#home" data-go="about">About H Holding</a></li>
+  </ul>
+  <div class="r"><a href="#" data-go="enquire" style="display:flex;gap:10px;align-items:center"><span class="hm">Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></a><button class="burg" id="burg" aria-label="Open menu"><i></i><i></i><i></i></button></div>
 </div></header>
 <nav class="mm" id="mm" aria-label="Menu"><button class="x" id="mx" aria-label="Close menu">&times;</button>
-  <a href="#project">The project</a><a href="#gallery">Gallery</a><a href="#amenities">Amenities</a><a href="#plans">Floor plans</a><a href="#location">Location</a><a href="#faq">FAQs</a><a href="#enquire">Get in touch</a></nav>
+  <a href="#home">Home</a><a href="#pulse-jaddaf-hotel">Pulse Jaddaf Hotel</a><a href="#bay-gate-tower">Bay Gate Tower</a><a href="#springs-luxe-estate">Springs Luxe Estate</a><a href="#" data-go="enquire">Get in touch</a>
+  <div class="ct"><span>+971 50 231 5976 (UAE)</span><span>+91 79943 64977 (India)</span><span>Hafeez@hholding.co.in</span></div>
+</nav>
 
 <style>
 .hero{position:relative;height:100svh;min-height:620px;color:#fff;overflow:hidden;background:#111}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:kb 18s ease-out forwards}
+.hero .sl{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease;pointer-events:none}
+.hero .sl.on{opacity:1;pointer-events:auto}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .sl.on img.bg{animation:kb 14s ease-out forwards}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,.05) 50%,rgba(0,0,0,.55) 100%)}
-.hc{position:absolute;z-index:2;left:0;right:0;bottom:120px;text-align:center;padding:0 20px}
+.hero .sl::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,.08) 50%,rgba(0,0,0,.62) 100%)}
+.hc{position:absolute;z-index:2;left:0;right:0;bottom:118px;text-align:center;padding:0 20px}
 .mark{display:inline-flex;flex-direction:column;align-items:center}
-.mark svg{width:46px;height:40px;margin-bottom:6px}
-.mark b{font-family:'Italiana',serif;font-weight:400;font-size:clamp(54px,8vw,104px);line-height:.9;letter-spacing:.08em}
-.mark span{font-family:var(--wide);font-size:11px;letter-spacing:.6em;margin-top:8px;opacity:.9}
-.hc h1{font-family:var(--wide);font-weight:400;font-size:clamp(18px,2.6vw,32px);letter-spacing:.1em;text-transform:uppercase;margin:26px 0 30px;text-wrap:balance}
+.mark b{font-family:'Italiana',serif;font-weight:400;font-size:clamp(46px,7.6vw,100px);line-height:.95;letter-spacing:.08em}
+.mark span{font-family:var(--wide);font-size:11px;letter-spacing:.45em;margin-top:10px;opacity:.92}
+.hc .h1{font-family:var(--wide);font-weight:400;font-size:clamp(16px,2.4vw,30px);letter-spacing:.1em;text-transform:uppercase;margin:22px 0 28px;text-wrap:balance}
+.hc .tag{display:table;margin-left:auto;margin-right:auto;font:500 10px var(--wide);letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.6);border-radius:40px;padding:6px 14px;margin-bottom:16px}
+.dots{position:absolute;z-index:3;left:50%;bottom:80px;transform:translateX(-50%);display:flex;gap:4px}
+.dots button{width:36px;height:30px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dots button i{display:block;width:24px;height:2px;background:rgba(255,255,255,.45);transition:background .3s}
+.dots button[aria-selected=true] i{background:#fff}
+.ill{position:absolute;z-index:3;right:max(2vw,14px);bottom:84px;font-size:10.5px;letter-spacing:.06em;opacity:.65}
+@media(max-width:600px){.ill{display:none}.hc{bottom:120px}.mark span{letter-spacing:.3em;font-size:10px}}
 </style>
-<section class="hero" id="top">
-  <img src="img/hero.jpg" alt="Springs Luxe Estate villa at dusk" fetchpriority="high">
-  <div class="hc">
-    <div class="mark"><svg viewBox="0 0 46 40" fill="none" stroke="#fff" stroke-width="1.2"><path d="M23 38V14M23 14c-3-6-9-9-15-8 3 5 8 8 15 8zM23 14c3-6 9-9 15-8-3 5-8 8-15 8zM23 20c-5-3-11-3-16 0 5 3 11 3 16 0zM23 20c5-3 11-3 16 0-5 3-11 3-16 0z"/></svg><b>SPRINGS</b><span>LUXE ESTATE</span></div>
-    <h1>Where the desert meets the water</h1>
-    <a class="pill w" href="#project">Explore</a>
-  </div>
-</section>
 
 <style>
-.dock{position:fixed;left:50%;bottom:16px;z-index:50;transform:translateX(-50%);width:min(1100px,calc(100% - 24px));display:flex;align-items:center;gap:16px;padding:8px 8px 8px 22px;border-radius:80px;background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 30px rgba(0,0,0,.12)}
+.dock{position:fixed;left:50%;bottom:16px;z-index:50;transform:translateX(-50%);width:min(1100px,calc(100% - 24px));display:flex;align-items:center;gap:16px;padding:8px 8px 8px 22px;border-radius:80px;background:rgba(255,255,255,.76);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 30px rgba(0,0,0,.12);transition:opacity .35s,transform .35s}
+.dock.hide{opacity:0;pointer-events:none;transform:translate(-50%,20px)}
 .dock .ml{font-family:'Italiana',serif;font-size:20px;letter-spacing:.08em;line-height:1;white-space:nowrap}
-.dock .mid{flex:1;text-align:center;font-family:var(--wide);font-size:12px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.dock .mid{flex:1;text-align:center;font-family:var(--wide);font-size:12px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dock .pill{min-height:42px;padding:0 30px}
-@media(max-width:600px){.dock .ml{display:none}.dock{padding-left:16px}.dock .mid{font-size:10.5px;text-align:left}.dock .pill{padding:0 18px}}
-.dock,.chat{transition:opacity .35s,transform .35s}.dock.hide{opacity:0;pointer-events:none;transform:translate(-50%,20px)}.chat.hide{opacity:0;pointer-events:none}
-.chat{position:fixed;right:18px;bottom:84px;z-index:49;width:46px;height:46px;border-radius:50%;background:var(--beige);display:grid;place-items:center;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+@media(max-width:600px){.dock .ml{display:none}.dock{padding-left:16px}.dock .mid{font-size:9.5px;text-align:left}.dock .pill{padding:0 16px;font-size:11px}}
+.chat{position:fixed;right:18px;bottom:84px;z-index:49;width:46px;height:46px;border-radius:50%;background:var(--beige);display:grid;place-items:center;box-shadow:0 4px 18px rgba(0,0,0,.12);transition:opacity .35s}
+.chat.hide{opacity:0;pointer-events:none}
 .chat svg{width:20px;height:20px}
 @media(max-width:600px){.chat{width:40px;height:40px;right:12px;bottom:78px}}
 </style>
-<div class="dock" id="dock" role="region" aria-label="Enquire">
-  <span class="ml">SPRINGS</span>
-  <span class="mid">Starting from AED 3.85M*</span>
-  <a class="pill k" href="#enquire">Enquire now</a>
-</div>
-<a class="chat" id="chat" href="#enquire" aria-label="Chat with us"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.5"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></a>
+<div class="dock" id="dock" role="region" aria-label="Enquire"><span class="ml" id="dml">H HOLDING</span><span class="mid" id="dmid">Properties for sale in Dubai</span><a class="pill k" href="#" data-go="enquire">Enquire now</a></div>
+<a class="chat" id="chat" href="https://wa.me/971502315976" aria-label="WhatsApp us"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.5"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></a>
 
 <style>
-.intro{background:linear-gradient(180deg,#cdbfa5 0%,#e3d9c6 55%,#f3eee5 100%);padding:clamp(80px,10vw,130px) 0 clamp(60px,8vw,100px)}
+.intro{background:linear-gradient(180deg,var(--w1,#cdbfa5) 0%,var(--w2,#e3d9c6) 55%,#f5f2ec 100%);padding:clamp(80px,10vw,130px) 0 clamp(60px,8vw,100px)}
 .intro .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(40px,8vw,140px)}
 .facts{display:grid;gap:30px;align-content:start}
 .facts p{font-family:var(--wide);text-transform:uppercase;letter-spacing:.1em}
 .facts .lbl{color:var(--ink2)}
-.facts .v{font-size:clamp(20px,2vw,26px);margin-top:4px}
-.intro h2{font-size:clamp(30px,3.6vw,46px);letter-spacing:.1em}
-.intro .txt{font-size:16.5px;line-height:1.7;color:var(--ink);margin-top:28px;max-width:52ch}
-.intro .acts{display:flex;gap:12px;align-items:center;margin-top:36px;flex-wrap:wrap}
-.note{font-size:12px;color:var(--ink2);margin-top:8px}
-@media(max-width:820px){.intro .g{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.facts .v{font-size:17px}.facts .note{grid-column:1/-1}}
-</style>
-<section class="intro" id="project">
-  <div class="wrap g">
-    <div class="facts rv">
-      <div><p class="lbl">A gated villa community</p><p class="v">Dubai, UAE</p></div>
-      <div><p class="lbl">Starting from</p><p class="v">AED 3,850,000*</p></div>
-      <div><p class="lbl">Payment plan</p><p class="v">60/40</p></div>
-      <div><p class="lbl">Handover</p><p class="v">December 2028</p></div>
-      <p class="note" style="font-family:var(--body);text-transform:none;letter-spacing:0">*Sample figures for presentation.</p>
-    </div>
-    <div class="rv">
-      <h2 class="t">Springs Luxe: where the desert meets the water</h2>
-      <p class="txt">Discover Springs Luxe Estate by H Holding Real Estate, a private collection of contemporary 4, 5 and 6-bedroom villas set around a landscaped lake. Natural stone, warm timber and walls of glass open every home to its garden and pool, while shaded avenues, parks and waterside trails make the community feel calm from the moment you arrive. Designed and built by H Holding, it is a home made to be lived in for generations.</p>
-      <div class="acts">
-        <a class="pill k" href="#enquire">Get in touch</a>
-        <a class="circ" href="#enquire" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2.5 2.5 4.6 5 5l1.2-1.3 2 1-.5 1.5c-3.6.3-8.6-4.7-8.3-8.3L10 7l1 2z"/></svg></a>
-        <a class="circ" href="#enquire" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-.film{padding:clamp(60px,7vw,90px) 0}
-.film .fr{position:relative;aspect-ratio:21/9;border-radius:12px;overflow:hidden;background:#ddd}
+.facts .v{font-size:clamp(18px,1.9vw,25px);margin-top:4px}
+.intro h2{font-size:clamp(26px,3.4vw,44px)}
+.intro .txt{font-size:16.5px;line-height:1.7;margin-top:28px;max-width:54ch}
+.intro .txt+.txt{margin-top:14px}
+.acts{display:flex;gap:12px;align-items:center;margin-top:36px;flex-wrap:wrap}
+@media(max-width:820px){.intro .g{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.facts .v{font-size:15px}}
+.film{padding:clamp(60px,7vw,90px) 0 clamp(30px,4vw,50px)}
+.film .fr{position:relative;aspect-ratio:21/9;border-radius:12px;overflow:hidden;background:#ddd;cursor:pointer}
 .film img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.4s}
 .film .fr:hover img{transform:scale(1)}
-.film button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-height:48px;padding:0 28px;border-radius:80px;border:0;background:rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font:500 12px/1 var(--wide);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;display:flex;gap:10px;align-items:center;white-space:nowrap}
-.film button:hover{background:rgba(255,255,255,.34)}
-.film button svg{width:12px;height:12px}
-@media(max-width:700px){.film .fr{aspect-ratio:4/3}.film button{font-size:10.5px;padding:0 20px;min-height:42px}}
-.lb{position:fixed;inset:0;z-index:90;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center;padding:60px 16px}
-.lb.o{display:flex}
-.lb img{max-height:82vh;border-radius:8px}
-.lb .x{position:absolute;top:18px;right:20px;width:46px;height:46px;border-radius:50%;border:1px solid #555;background:none;color:#fff;font-size:26px;cursor:pointer}
-.lb .pv,.lb .nx{position:absolute;top:50%;width:46px;height:46px;border-radius:50%;border:1px solid #555;background:rgba(0,0,0,.4);color:#fff;cursor:pointer;font-size:18px}
-.lb .pv{left:16px}.lb .nx{right:16px}
-.lb .cap{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#bbb;font:12px var(--wide);letter-spacing:.1em;text-transform:uppercase}
-</style>
-<section class="film">
-  <div class="wrap"><div class="fr rv">
-    <img src="img/ext1.jpg" alt="Front elevation of a Springs Luxe villa" loading="lazy">
-    <button id="disc"><svg viewBox="0 0 12 12" fill="#fff"><path d="M2 1l9 5-9 5z"/></svg>Discover the project</button>
-  </div></div>
-</section>
-<div class="lb" id="lb" role="dialog" aria-label="Gallery"><button class="x" id="lbx" aria-label="Close">&times;</button><button class="pv" id="lbp" aria-label="Previous">&larr;</button><img id="lbi" alt=""><button class="nx" id="lbn" aria-label="Next">&rarr;</button><div class="cap" id="lbc"></div></div>
-
-<style>
-.bro{padding:clamp(40px,5vw,70px) 0 clamp(70px,8vw,110px)}
+.film .fr span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-height:48px;padding:0 28px;border-radius:80px;background:rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font:500 12px/1 var(--wide);letter-spacing:.1em;text-transform:uppercase;display:flex;gap:10px;align-items:center;white-space:nowrap}
+@media(max-width:700px){.film .fr{aspect-ratio:4/3}.film .fr span{font-size:10.5px;padding:0 20px;min-height:42px}}
+.bro{padding:clamp(30px,4vw,50px) 0 clamp(70px,8vw,110px)}
 .bro .g{display:grid;grid-template-columns:minmax(0,.32fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:end}
-.bro .side .mk{font-family:'Italiana',serif;font-size:clamp(52px,6vw,84px);line-height:.9;letter-spacing:.06em}
-.bro .side .sub{font-family:var(--wide);font-size:10px;letter-spacing:.6em;margin-top:6px}
-.bro .side .pill{margin-top:28px}
-.bro .side svg{width:16px;height:16px}
+.bro .mk{font-family:'Italiana',serif;font-size:clamp(40px,5vw,72px);line-height:.95;letter-spacing:.06em}
+.bro .sub{font-family:var(--wide);font-size:10px;letter-spacing:.3em;margin-top:8px}
+.bro .side .pill{margin-top:28px}.bro .side svg{width:16px;height:16px}
 .rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px}
 .rail::-webkit-scrollbar{display:none}
-.rail figure{flex:0 0 88%;scroll-snap-align:start;aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin:0;position:relative;cursor:zoom-in}
+.rail figure{flex:0 0 88%;scroll-snap-align:start;aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin:0;position:relative;cursor:zoom-in;background:var(--line)}
 .rail img{width:100%;height:100%;object-fit:cover}
-.rail figcaption{position:absolute;left:18px;bottom:16px;color:#fff;font:500 11px var(--wide);letter-spacing:.1em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.rail figcaption{position:absolute;left:18px;bottom:16px;color:#fff;font:500 11px var(--wide);letter-spacing:.1em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .ctl{display:flex;align-items:center;gap:18px;margin-top:26px}
 .prog{flex:1;height:1px;background:var(--line2);position:relative}
-.prog i{position:absolute;left:0;top:-1px;height:3px;background:var(--ink);width:20%;transition:left .3s,width .3s}
+.prog i{position:absolute;left:0;top:-1px;height:3px;background:var(--ink);width:20%;transition:left .3s}
 .ar{width:46px;height:46px;border-radius:50%;border:0;background:var(--line);cursor:pointer;font-size:17px;transition:background .3s}
 .ar:hover{background:var(--line2)}.ar.n{background:none}
 @media(max-width:820px){.bro .g{grid-template-columns:1fr}.rail figure{flex-basis:92%}}
-</style>
-<section class="bro" id="gallery">
-  <div class="wrap">
-    <div class="g">
-      <div class="side rv"><div class="mk">SPRINGS</div><div class="sub">LUXE ESTATE</div>
-        <a class="pill o" href="#enquire"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2 13h12"/></svg>Brochure</a></div>
-      <div class="rv"><div class="rail" id="rail"></div></div>
-    </div>
-    <div class="ctl"><div class="prog"><i id="prog"></i></div><button class="ar" id="rp" aria-label="Previous image">&larr;</button><button class="ar n" id="rn" aria-label="Next image">&rarr;</button></div>
-  </div>
-</section>
-
-<style>
-.am{padding:0 0 clamp(80px,9vw,120px)}
-.tabs{display:flex;justify-content:flex-start;gap:clamp(8px,2vw,30px);margin-top:44px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}
+.nums{background:#f6f5f3;padding:clamp(70px,8vw,110px) 0}
+.ng{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:44px 24px;margin-top:50px;text-align:center}
+.ng svg{width:44px;height:44px;margin:0 auto 14px;fill:none;stroke:var(--gold);stroke-width:1.1}
+.ng b{display:block;font-family:var(--wide);font-weight:400;font-size:clamp(22px,2.8vw,38px);letter-spacing:.02em;line-height:1.1}
+.ng span{display:block;font-size:14.5px;color:var(--ink2);margin-top:6px}
+@media(max-width:760px){.ng{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px}.ng.k3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px}.ng.k3 b{font-size:22px}.ng span{font-size:13px}}
+.am{padding:clamp(80px,9vw,120px) 0}
+.tabs{display:flex;justify-content:flex-start;gap:clamp(8px,2vw,26px);margin-top:44px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}
 .tabs::-webkit-scrollbar{display:none}
 .tab:first-child{margin-left:auto}.tab:last-child{margin-right:auto}
-.tab{flex:0 0 auto;width:118px;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;color:#a9a7a3;transition:color .3s}
+.tab{flex:0 0 auto;width:120px;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;color:#a9a7a3;transition:color .3s}
 .tab:hover{color:var(--ink2)}
 .tab svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:1}
 .tab span{font:500 10px/1.35 var(--wide);letter-spacing:.08em;text-transform:uppercase;text-align:center}
 .tab[aria-selected=true]{color:var(--ink)}
-.am .desc{margin:34px 0 26px;font-size:16.5px;max-width:70ch;min-height:3.2em}
-.am .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.42fr);gap:18px}
-.am .stage div{border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:var(--line)}
-.am .stage div+div{aspect-ratio:auto}
-.am .stage img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
-@media(max-width:700px){.am .stage{grid-template-columns:1fr}.am .stage div+div{display:none}}
-</style>
-<section class="am" id="amenities">
-  <div class="wrap">
-    <h2 class="t st rv">A world of amenities</h2>
-    <div class="tabs rv" role="tablist" id="tabs"></div>
-    <p class="desc" id="adesc"></p>
-    <div class="stage rv"><div><img id="aimg" alt=""></div><div><img id="anext" alt="" aria-hidden="true"></div></div>
-  </div>
-</section>
-
-<style>
-.fp{background:#f6f5f3;padding:clamp(80px,9vw,120px) 0}
-.fp .sel{display:flex;justify-content:center;gap:10px;margin-top:36px;flex-wrap:wrap}
-.fp .sel button{min-height:44px;padding:0 24px;border-radius:80px;border:1px solid var(--line2);background:#fff;font:500 11px var(--wide);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
-.fp .sel button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.fp .g{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(30px,5vw,70px);margin-top:40px;align-items:center}
-.fp .pl{background:#fff;border-radius:12px;padding:16px}
-.fp .pl img{width:100%;aspect-ratio:4/3;object-fit:contain}
-.fp .fl{display:flex;gap:6px;margin-bottom:10px}
-.fp .fl button{background:none;border:0;border-bottom:1px solid transparent;padding:8px 4px;font:500 10.5px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);cursor:pointer}
-.fp .fl button[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
-.spec div{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line2)}
-.spec div:first-child{border-top:1px solid var(--line2)}
-.spec span{font:500 10.5px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.spec b{font-family:var(--wide);font-weight:400;font-size:17px;letter-spacing:.06em;white-space:nowrap}
-@media(max-width:820px){.fp .g{grid-template-columns:1fr}}
-</style>
-<section class="fp" id="plans">
-  <div class="wrap">
-    <h2 class="t st rv">Floor plans</h2>
-    <div class="sel rv" role="tablist" id="sel"></div>
-    <div class="g">
-      <div class="pl rv"><div class="fl" role="tablist"><button role="tab" aria-selected="true" data-f="1">Ground floor</button><button role="tab" aria-selected="false" data-f="2">First floor</button></div><img id="fpi" src="img/fp1.jpg" alt="Villa floor plan" loading="lazy"></div>
-      <div class="rv"><div class="spec" id="spec"></div><a class="pill k" href="#enquire" style="margin-top:30px">Request floor plans</a><p class="note">Sizes and prices are sample figures.</p></div>
-    </div>
-  </div>
-</section>
-
-<style>
+.am .desc{margin:34px 0 26px;font-size:16.5px;max-width:72ch;min-height:3.2em}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.42fr);gap:18px}
+.stage div{border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:var(--line)}
+.stage div+div{aspect-ratio:auto}
+.stage img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+@media(max-width:700px){.stage{grid-template-columns:1fr}.stage div+div{display:none}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--sb,#fff)}
+.split .tx{padding:clamp(60px,8vw,120px) max(4vw,20px);display:flex;flex-direction:column;justify-content:center}
+.split .tx>*{max-width:580px}
+.split .ph{position:relative;min-height:560px}
+.split .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split h2{font-size:clamp(22px,2.6vw,34px);margin:10px 0 20px}
+.split p{color:var(--ink2)}
+.split.dark{background:#1b1b1b;color:#fff}.split.dark p{color:#c9c7c3}.split.dark .lbl{color:var(--gold)}.split.dark .note{color:#9a9996}
+@media(max-width:900px){.split{grid-template-columns:1fr}.split .ph{min-height:360px}.split.rev .ph{order:-1}}
+.kv{display:grid;margin-top:26px;border-top:1px solid var(--line2)}
+.kv div{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line2)}
+.kv span{font:500 10.5px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding-top:3px;flex:none}
+.kv b{font-weight:400;font-size:15.5px;text-align:right}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 14px}
+.big b{display:block;font-family:var(--wide);font-weight:400;font-size:clamp(22px,2.4vw,34px);line-height:1.1;white-space:nowrap}
+.big span{display:block;font-size:13px;color:#a9a7a3;margin-top:8px;line-height:1.4}
+@media(max-width:560px){.big{grid-template-columns:1fr 1fr}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:26px;padding-top:22px;border-top:1px solid #3a3a3a}
+.three h3{font:500 12px var(--wide);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.three p{font-size:14.5px}
+@media(max-width:700px){.three{grid-template-columns:1fr}}
 .loc{padding:clamp(80px,9vw,120px) 0 0}
-.loc .lbl{text-align:center;display:block;color:var(--ink2)}
-.loc h2{margin-top:10px}
-.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:42px auto 0;max-width:1000px;padding:0 20px}
-.tl::before{content:"";position:absolute;left:12.5%;right:12.5%;top:56px;height:1px;background:var(--ink)}
-.tl div{text-align:center;position:relative;cursor:pointer}
-.tl p{font:500 11px/1.4 var(--wide);letter-spacing:.1em;text-transform:uppercase;height:34px}
+.loc>.lbl{text-align:center;display:block;color:var(--ink2)}
+.loc h2{margin-top:10px;padding:0 16px}
+.tl{position:relative;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));margin:42px auto 0;max-width:1080px;padding:0 20px}
+.tl::before{content:"";position:absolute;left:calc(20px + (100% - 40px) / var(--n,4) / 2);right:calc(20px + (100% - 40px) / var(--n,4) / 2);top:56px;height:1px;background:var(--ink)}
+.tl div{text-align:center;position:relative;cursor:pointer;padding:0 4px}
+.tl p{font:500 11px/1.35 var(--wide);letter-spacing:.06em;text-transform:uppercase;height:34px;display:flex;align-items:flex-end;justify-content:center}
 .tl i{display:block;width:8px;height:8px;border-radius:50%;background:var(--ink);margin:18px auto 0;transition:transform .3s}
 .tl div.on i{transform:scale(1.8)}
-.car{position:absolute;top:44px;left:12.5%;width:44px;height:22px;transform:translateX(-50%);transition:left .9s cubic-bezier(.6,0,.2,1)}
-.map{position:relative;margin-top:30px;height:min(70vh,620px);background:#eeedeb;overflow:hidden}
-.map svg.m{position:absolute;inset:0;width:100%;height:100%}
-.map .near{position:absolute;right:max(4vw,16px);top:24px;background:#fff;border-radius:12px;padding:18px 22px;width:min(320px,calc(100% - 32px));box-shadow:0 10px 30px rgba(0,0,0,.08)}
-.map .near h3{font:500 10.5px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
-.map .near li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
-.map .near li:last-child{border:0}
-.map .near b{font:400 13px var(--wide);white-space:nowrap}
-.map .near ul{list-style:none;padding:0}
-@media(max-width:700px){.map{height:auto;overflow:visible;background:#fff}.map svg.m{position:relative;height:340px;display:block}.map .near{position:static;width:auto;margin:16px;box-shadow:none;border:1px solid var(--line)}.tl p{font-size:9.5px}.tl{padding:0 8px}}
-</style>
-<section class="loc" id="location">
-  <span class="lbl rv">Close to everything you need</span>
-  <h2 class="t st rv">Connected to Dubai</h2>
-  <div class="tl rv" id="tl">
-    <svg class="car" id="car" viewBox="0 0 44 22" aria-hidden="true"><path d="M3 15c0-3 2-4 5-4.5L13 6c2-1.5 4-2 8-2h4c4 0 7 1.5 10 5l4 1.5c2 .6 3 2 3 4.5v1H3z" fill="#fff" stroke="#222" stroke-width="1"/><circle cx="11" cy="16" r="3.2" fill="#222"/><circle cx="33" cy="16" r="3.2" fill="#222"/></svg>
-    <div class="on" data-i="0"><p>Springs Luxe</p><i></i></div>
-    <div data-i="1"><p>5<br>minutes</p><i></i></div>
-    <div data-i="2"><p>15<br>minutes</p><i></i></div>
-    <div data-i="3"><p>25<br>minutes</p><i></i></div>
-  </div>
-  <div class="map rv">
-    <svg class="m" viewBox="0 0 1400 620" preserveAspectRatio="xMidYMid slice" aria-label="Schematic map of Springs Luxe Estate and nearby destinations" role="img">
-      <rect width="1400" height="620" fill="#eeedeb"/>
-      <g fill="#e3e2df"><path d="M0 0h420l-60 180L0 220z"/><path d="M900 0h500v260l-380 40z"/><path d="M80 420l320-60 80 260H0z"/><path d="M980 400l420-60v280H900z"/></g>
-      <g fill="none" stroke="#fff" stroke-linecap="round"><path d="M-20 300C300 260 600 330 900 280S1300 240 1420 250" stroke-width="16"/><path d="M520 -20C560 180 600 380 560 640" stroke-width="14"/><path d="M180 -20C260 200 240 420 340 640" stroke-width="9"/><path d="M1080 -20C1020 200 1060 420 980 640" stroke-width="9"/><path d="M-20 520C400 470 800 560 1420 470" stroke-width="7"/><path d="M-20 120C500 160 900 90 1420 140" stroke-width="7"/></g>
-      <g fill="none" stroke="#dcdad6" stroke-width="2"><path d="M700 200c40 30 80 30 120 0s80-30 120 0"/><path d="M640 420c50 20 100 10 140-10"/></g>
-      <path d="M760 360c30-20 70-20 90 5s-10 55-50 50-70-30-40-55z" fill="#cfd6d8"/>
-      <g font-family="Lexend Exa,sans-serif" font-size="12" fill="#8c8a86" letter-spacing="1.5"><text x="130" y="90">DUBAI MARINA</text><text x="1060" y="90">DOWNTOWN DUBAI</text><text x="1110" y="560">DXB AIRPORT</text><text x="110" y="590">AL MAKTOUM INTL</text><text x="600" y="250">GOLF CLUB</text><text x="880" y="330">MALL</text></g>
-      <g transform="translate(800,300)"><rect x="-52" y="-46" width="104" height="34" rx="17" fill="#222"/><path d="M-6 -12 0 -4 6 -12z" fill="#222"/><text y="-24" text-anchor="middle" font-family="Lexend Exa,sans-serif" font-size="11" fill="#fff" letter-spacing="1.5">SPRINGS</text><circle r="5" fill="#222"/></g>
-    </svg>
-    <div class="near"><h3>Drive times*</h3><ul id="near"></ul></div>
-  </div>
-</section>
-
-<style>
-.life{position:relative;min-height:min(100vh,900px);display:grid;place-items:center;overflow:hidden;padding:60px 16px}
+.tl small{display:block;font-size:12px;color:var(--mute);margin-top:12px;line-height:1.35}
+.car{position:absolute;top:44px;width:44px;height:22px;transform:translateX(-50%);transition:left .9s cubic-bezier(.6,0,.2,1)}
+.mapimg{position:relative;margin-top:34px;height:min(74vh,640px);overflow:hidden;background:#ddd}
+.mapimg>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.near{position:absolute;right:max(4vw,16px);top:24px;background:#fff;border-radius:12px;padding:18px 22px;width:min(340px,calc(100% - 32px));box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.near h3{font:500 10.5px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.near ul{list-style:none;padding:0}
+.near li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.near li:last-child{border:0}
+.near b{font:400 13px var(--wide);white-space:nowrap}
+.near p{font-size:11.5px;color:var(--mute);margin-top:6px}
+@media(max-width:700px){.mapimg{height:auto;overflow:visible;background:#fff}.mapimg>img{position:relative;height:300px}.near{position:static;width:auto;margin:16px;box-shadow:none;border:1px solid var(--line)}.tl p{font-size:8.5px;height:40px;letter-spacing:.03em}.tl{padding:0 6px}.tl small{font-size:10px}.tl::before{top:62px}.car{top:50px}}
+.tbl{width:100%;border-collapse:collapse;margin-top:26px;font-size:14.5px}
+.tbl th{font:500 10.5px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);text-align:left;padding:10px 8px;border-bottom:1px solid var(--line2)}
+.tbl td{padding:13px 8px;border-bottom:1px solid var(--line2);vertical-align:top}
+.tbl td.n,.tbl th.n{text-align:right;white-space:nowrap}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.seg button{min-height:40px;padding:0 16px;border-radius:80px;border:1px solid var(--line2);background:#fff;font:500 10px var(--wide);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.seg button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bars{margin-top:22px;display:grid;gap:12px}
+.bars div{display:grid;grid-template-columns:140px minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:14px}
+.bars i{display:block;height:8px;border-radius:8px;background:var(--line)}
+.bars i b{display:block;height:100%;border-radius:8px;background:var(--gold);transition:width .6s}
+.bars em{font-style:normal;text-align:right;white-space:nowrap;font-size:13px;color:var(--ink2)}
+@media(max-width:520px){.bars div{grid-template-columns:104px minmax(0,1fr) 84px;font-size:12.5px}.bars em{font-size:12px}}
+.life{position:relative;min-height:min(100vh,880px);display:grid;place-items:center;overflow:hidden;padding:60px 16px}
 .life>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.life .p{position:relative;z-index:2;width:min(400px,100%);padding:40px 30px;text-align:center;color:#fff;background:rgba(80,80,78,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:4px}
-.life .p .lbl{color:#fff;opacity:.8}
-.life h2{font-size:clamp(24px,2.6vw,32px);margin:10px 0 18px}
+.life .p{position:relative;z-index:2;width:min(420px,100%);padding:40px 30px;text-align:center;color:#fff;background:rgba(60,60,58,.52);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:4px}
+.life .p .lbl{color:#fff;opacity:.85}
+.life h2{font-size:clamp(20px,2.4vw,30px);margin:10px 0 18px}
 .life p.x{font-size:15px;line-height:1.65}
 .life .pill{margin-top:26px;width:100%}
-</style>
-<section class="life">
-  <img src="img/community.jpg" alt="Lake and parkland at Springs Luxe Estate" loading="lazy">
-  <div class="p rv"><span class="lbl">Springs Luxe Estate</span><h2 class="t">Where life finds you</h2><p class="x">A self-contained community planned around a central lake, with palm-lined avenues, shaded parks, walking and cycling trails, a residents' clubhouse and everyday retail, all within the gates.</p><a class="pill w" href="#enquire">Explore</a></div>
-</section>
-
-<style>
 .faq{background:#f6f5f3;padding:clamp(80px,9vw,120px) 0}
 .faq .g{display:grid;grid-template-columns:minmax(0,.4fr) minmax(0,1fr);gap:clamp(30px,6vw,90px)}
 .faq h2{font-size:clamp(26px,2.6vw,34px)}
@@ -327,157 +252,400 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"";flex:none;width:10px;height:10px;border-right:1.3px solid var(--ink);border-bottom:1.3px solid var(--ink);transform:rotate(45deg);margin-top:4px;transition:transform .3s}
 details[open] summary::after{transform:rotate(-135deg);margin-top:9px}
 details p{padding:0 40px 22px 0;color:var(--ink2)}
-@media(max-width:820px){.faq .g{grid-template-columns:1fr}}
-</style>
-<section class="faq" id="faq"><div class="wrap g"><h2 class="t rv">FAQs</h2><div class="rv" id="faqs"></div></div></section>
-
-<style>
+@media(max-width:820px){.faq .g{grid-template-columns:1fr}details p{padding-right:0}}
+.props{padding:clamp(80px,9vw,120px) 0}
+.props .sub{text-align:center;color:var(--ink2);max-width:640px;margin:16px auto 0}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:50px}
+.pc{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:4/5;color:#fff;background:#222}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.pc:hover img{transform:scale(1.05)}
+.pc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,rgba(0,0,0,.1) 55%,rgba(0,0,0,.8))}
+.pc .c{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:28px}
+.pc .k{font:500 10px var(--wide);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.pc h3{font-family:var(--wide);font-weight:400;font-size:clamp(20px,2.2vw,28px);letter-spacing:.1em;text-transform:uppercase;margin:8px 0 14px}
+.pc ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;opacity:.92}
+.pc .pr{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.3)}
+.pc .pr b{font:400 16px var(--wide);letter-spacing:.06em}
+.pc .tagc{position:absolute;z-index:2;top:18px;left:18px;background:rgba(255,255,255,.9);color:var(--ink);font:500 10px var(--wide);letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:40px}
+.pc.wide{grid-column:1/-1;aspect-ratio:21/9}
+@media(max-width:760px){.pg{grid-template-columns:1fr}.pc,.pc.wide{aspect-ratio:4/5}.pc .c{padding:22px}}
+.prem{padding:clamp(80px,9vw,120px) 0 clamp(60px,7vw,90px);text-align:center}
+.prem p.sub{max-width:720px;margin:20px auto 0;color:var(--ink2)}
 .ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#fff}
 .ct .l{padding:clamp(70px,8vw,120px) max(4vw,20px);max-width:660px;margin-left:auto;width:100%}
 .ct h2{font-size:clamp(26px,2.6vw,34px)}
-.ct .lead{margin-top:20px;color:var(--ink2)}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:34px 0}
-.nums b{display:block;font-family:var(--wide);font-weight:400;font-size:clamp(24px,2.4vw,32px)}
-.nums span{font-size:14px;color:var(--ink2)}
+.ct .lead{margin-top:18px;color:var(--ink2)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:28px 0 30px}
+.cards a{border:1px solid var(--line2);border-radius:12px;padding:14px;font-size:13.5px;display:flex;flex-direction:column;gap:4px;transition:border-color .3s}
+.cards a:hover{border-color:var(--ink)}
+.cards span{font:500 9.5px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.cards b{font-weight:500;overflow-wrap:anywhere}
 .ct .ph{position:relative;min-height:560px}
 .ct .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+form.ef{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .f{display:flex;flex-direction:column}.f.w{grid-column:1/-1}
 .f label{font:500 10px var(--wide);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 6px 18px}
-input,select,textarea{font:400 16px/1.3 var(--body);color:var(--ink);background:#f6f5f3;border:1px solid transparent;border-radius:80px;padding:0 20px;min-height:50px;-webkit-appearance:none;appearance:none}
+input,select,textarea{font:400 16px/1.3 var(--body);color:var(--ink);background:#f6f5f3;border:1px solid transparent;border-radius:80px;padding:0 20px;min-height:50px;-webkit-appearance:none;appearance:none;width:100%}
 textarea{border-radius:22px;padding:14px 20px;resize:vertical;min-height:90px}
-select{background:#f6f5f3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23222'/%3E%3C/svg%3E") no-repeat right 18px center}
+select{background:#f6f5f3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23222'/%3E%3C/svg%3E") no-repeat right 18px center;padding-right:40px}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);background-color:#fff}
-.phn{display:grid;grid-template-columns:104px minmax(0,1fr);gap:8px}
+.phn{display:grid;grid-template-columns:108px minmax(0,1fr);gap:8px}
 .chk{grid-column:1/-1;display:flex;gap:10px;font-size:13.5px;color:var(--ink2);align-items:flex-start}
-.chk input{width:18px;height:18px;min-height:0;padding:0;margin-top:2px;border-radius:3px;-webkit-appearance:checkbox;appearance:auto;accent-color:#222}
+.chk input{width:18px;height:18px;min-height:0;padding:0;margin-top:2px;border-radius:3px;-webkit-appearance:checkbox;appearance:auto;accent-color:#222;flex:none}
 .err{grid-column:1/-1;color:#b3261e;font-size:13px;min-height:18px}
 .done{display:none;padding:34px;border-radius:12px;background:#f6f5f3}
 .done h3{font-family:var(--wide);font-weight:400;font-size:22px;letter-spacing:.1em;text-transform:uppercase}
 .done p{margin-top:10px;color:var(--ink2)}
-@media(max-width:900px){.ct{grid-template-columns:1fr}.ct .l{margin:0;max-width:none}.ct .ph{min-height:420px;order:-1}}
-@media(max-width:520px){form{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:900px){.ct{grid-template-columns:1fr}.ct .l{margin:0;max-width:none}.ct .ph{min-height:340px;order:-1}}
+@media(max-width:560px){form.ef{grid-template-columns:1fr}.cards{grid-template-columns:1fr}}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(10,10,10,.95);display:none;align-items:center;justify-content:center;padding:60px 16px}
+.lb.o{display:flex}
+.lb img{max-height:78vh;border-radius:8px}
+.lb button{position:absolute;width:46px;height:46px;border-radius:50%;border:1px solid #555;background:rgba(0,0,0,.4);color:#fff;cursor:pointer;font-size:18px}
+.lb .x{top:18px;right:20px;font-size:26px}
+.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+.lb .cap{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#bbb;font:12px var(--wide);letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:60px}.lb .pv{left:calc(50% - 56px)}.lb .nx{right:calc(50% - 56px)}}
 </style>
+
+<main id="views">
+  <section class="view" id="v-home" data-view="home"></section>
+  <section class="view" id="v-pulse-jaddaf-hotel" data-view="pulse-jaddaf-hotel"></section>
+  <section class="view" id="v-bay-gate-tower" data-view="bay-gate-tower"></section>
+  <section class="view" id="v-springs-luxe-estate" data-view="springs-luxe-estate"></section>
+</main>
+
 <section class="ct" id="enquire">
-  <div class="l" id="about">
-    <h2 class="t rv">Register your interest</h2>
-    <p class="lead rv">H Holding Real Estate is the development and construction arm of H Holding Enterprises, a diversified group spanning international trade, real estate and infrastructure. Share your details and our sales team will contact you with prices, floor plans and the full brochure.</p>
-    <div class="nums rv"><div><b>30</b><span>Years of founder experience</span></div><div><b>3</b><span>Group divisions</span></div><div><b>2025</b><span>Group rebrand</span></div></div>
-    <form id="form" novalidate class="rv">
+  <div class="l">
+    <span class="lbl">Sale enquiries</span>
+    <h2 class="t" style="margin-top:10px">Let's talk</h2>
+    <p class="lead">Arrange a viewing, request the full brochure or make an offer. Payment terms can be discussed.</p>
+    <div class="cards">
+      <a href="https://wa.me/971502315976"><span>WhatsApp, Dubai</span><b>+971 50 231 5976</b></a>
+      <a href="https://wa.me/917994364977"><span>WhatsApp, India</span><b>+91 79943 64977</b></a>
+      <a href="mailto:Hafeez@hholding.co.in"><span>Email</span><b>Hafeez@hholding.co.in</b></a>
+    </div>
+    <form class="ef" id="form" novalidate>
       <div class="f"><label for="fn">First name*</label><input id="fn" autocomplete="given-name"></div>
       <div class="f"><label for="ln">Last name*</label><input id="ln" autocomplete="family-name"></div>
       <div class="f w"><label for="em">Email*</label><input id="em" type="email" autocomplete="email"></div>
       <div class="f w"><label for="ph">Mobile*</label><div class="phn"><select id="cc" aria-label="Country code"></select><input id="ph" type="tel" autocomplete="tel-national"></div></div>
-      <div class="f"><label for="co">Country*</label><select id="co"></select></div>
-      <div class="f"><label for="ty">Villa type</label><select id="ty"><option>4 bedroom villa</option><option>5 bedroom villa</option><option>6 bedroom villa</option><option>Not sure yet</option></select></div>
-      <label class="chk"><input type="checkbox" id="ok"><span>I agree to be contacted by H Holding about this project and accept the terms and conditions.</span></label>
+      <div class="f"><label for="pp">Property*</label><select id="pp"><option>Pulse Jaddaf Hotel</option><option>Bay Gate Tower</option><option>Springs Luxe Estate (concept)</option><option>General enquiry</option></select></div>
+      <div class="f"><label for="iq">I would like to</label><select id="iq"><option>Arrange a viewing</option><option>Receive the brochure</option><option>Make an offer</option><option>Discuss payment terms</option></select></div>
+      <div class="f w"><label for="ms">Message</label><textarea id="ms"></textarea></div>
+      <label class="chk"><input type="checkbox" id="ok"><span>I agree to be contacted by H Holding about this enquiry.</span></label>
       <div class="err" id="err" role="alert"></div>
-      <div class="f w"><button class="pill k" type="submit" style="align-self:flex-start">Submit</button></div>
+      <div class="f w" style="flex-direction:row;gap:10px;flex-wrap:wrap"><button class="pill k" type="submit">Submit</button><a class="pill o" id="wa" href="https://wa.me/971502315976">Send on WhatsApp</a></div>
     </form>
-    <div class="done" id="done" tabindex="-1"><h3>Thank you</h3><p id="dt"></p><p class="note">Demo preview: enquiries are not sent yet.</p></div>
+    <div class="done" id="done" tabindex="-1"><h3>Thank you</h3><p id="dt"></p></div>
   </div>
-  <div class="ph"><img src="img/intro.jpg" alt="Entrance of a Springs Luxe villa" loading="lazy"></div>
+  <div class="ph"><img id="ctimg" src="img/h-lobby.jpg" alt="" loading="lazy"></div>
 </section>
 
 <style>
 footer{background:var(--ink);color:#fff;padding:56px 0 100px;font-size:13px}
-.ft{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:30px 50px;align-items:center;padding-bottom:44px;border-bottom:1px solid #3a3a3a}
+.ft{display:grid;grid-template-columns:auto minmax(0,1fr);gap:30px 50px;align-items:center;padding-bottom:40px;border-bottom:1px solid #3a3a3a}
 .ft .logo{font-size:22px}
-.soc{display:flex;gap:16px}.soc a{width:26px;height:26px;display:grid;place-items:center}.soc svg{width:22px;height:22px}
-.news p{font-size:14px;margin-bottom:12px}
-.news form{display:flex;grid-template-columns:none;gap:0;background:#fff;border-radius:80px;padding:4px}
-.news input{flex:1;background:#fff;min-height:40px}
-.news button{min-height:40px;padding:0 24px}
-.news small{display:block;margin-top:10px;color:#bbb}
+.ft p{color:#bdbcba;max-width:60ch;justify-self:end;text-align:right}
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;padding-top:40px}
 .cols h4{font:500 11px var(--wide);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px;color:#ddd}
 .cols ul{list-style:none;padding:0;display:grid;gap:8px;color:#bdbcba}
 .cols a:hover{color:#fff}
 .legal{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;margin-top:44px;padding-top:22px;border-top:1px solid #3a3a3a;color:#9a9996;font-size:12px}
-@media(max-width:900px){.ft{grid-template-columns:1fr}.cols{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.ft{grid-template-columns:1fr}.ft p{justify-self:start;text-align:left}.cols{grid-template-columns:1fr 1fr}}
 </style>
 <footer>
   <div class="wrap">
-    <div class="ft">
-      <a class="logo" href="#top">H HOLDING<small>REAL ESTATE</small></a>
-      <div class="soc">
-        <a href="#enquire" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/></svg></a>
-        <a href="#enquire" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="16.8" cy="7.2" r=".6" fill="#fff"/></svg></a>
-        <a href="#enquire" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="#fff"/></svg></a>
-        <a href="#enquire" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10v6M8 7.5v.5M11.5 16v-6M11.5 12.5c0-1.5 1-2.5 2.3-2.5s2.2 1 2.2 2.5V16"/></svg></a>
-      </div>
-      <div class="news"><p>Sign up for our exclusive newsletter</p><form id="nf" novalidate><input id="ne" type="email" placeholder="Email" aria-label="Email"><button class="pill k" type="submit">Submit</button></form><small id="nm">By signing up you accept our terms and conditions</small></div>
-    </div>
+    <div class="ft"><a class="logo" href="#home">H HOLDING<small>REAL ESTATE</small></a><p>H Holding Real Estate is the property arm of H Holding Enterprises, a diversified group active in international trade, real estate and infrastructure.</p></div>
     <div class="cols">
-      <div><h4>Why H Holding</h4><ul><li><a href="#about">About H Holding</a></li><li><a href="#about">Founder's message</a></li><li><a href="https://hholding.co.in">H Holding Enterprises</a></li></ul></div>
-      <div><h4>Springs Luxe</h4><ul><li><a href="#project">The project</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#plans">Floor plans</a></li><li><a href="#location">Location</a></li></ul></div>
-      <div><h4>The group</h4><ul><li><a href="https://hholding.co.in">Import &amp; Export</a></li><li><a href="https://hholding.co.in">Real Estate</a></li><li><a href="https://hholding.co.in">Infrastructure</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li>hafeez@hholding.co.in</li><li><a href="#enquire">Get in touch</a></li><li><a href="#enquire">Schedule call</a></li></ul></div>
+      <div><h4>Properties</h4><ul><li><a href="#pulse-jaddaf-hotel">Pulse Jaddaf Hotel</a></li><li><a href="#bay-gate-tower">Bay Gate Tower</a></li><li><a href="#springs-luxe-estate">Springs Luxe Estate</a></li></ul></div>
+      <div><h4>The group</h4><ul><li><a href="https://hholding.co.in">H Holding Enterprises</a></li><li><a href="https://hholding.co.in">Import &amp; Export</a></li><li><a href="https://hholding.co.in">Infrastructure</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+971502315976">+971 50 231 5976 (UAE)</a></li><li><a href="tel:+917994364977">+91 79943 64977 (India)</a></li><li><a href="mailto:Hafeez@hholding.co.in">Hafeez@hholding.co.in</a></li></ul></div>
+      <div><h4>Enquire</h4><ul><li><a href="#" data-go="enquire">Arrange a viewing</a></li><li><a href="#" data-go="enquire">Request a brochure</a></li><li><a href="#" data-go="enquire">Make an offer</a></li></ul></div>
     </div>
-    <div class="legal"><span>Demo website. Prices, dates and drive times marked * are sample figures. &copy; <span id="yr"></span> H Holding Enterprises</span><span>Terms and Conditions · Privacy Policy · Cookie Policy</span></div>
+    <div class="legal"><span>Photographs are illustrative. Figures are from the property brochures and are approximate; rent potential is an estimate, not a guarantee of income.</span><span>&copy; <span id="yr"></span> H Holding Enterprises</span></div>
   </div>
 </footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Gallery"><button class="x" id="lbx" aria-label="Close">&times;</button><button class="pv" id="lbp" aria-label="Previous">&larr;</button><img id="lbi" alt=""><button class="nx" id="lbn" aria-label="Next">&rarr;</button><div class="cap" id="lbc"></div></div>
 
 <script>
 {
 const $=id=>document.getElementById(id);
-// nav
-const nav=$('nav');const onS=()=>nav.classList.toggle('s',scrollY>innerHeight*.8);addEventListener('scroll',onS,{passive:true});onS();
-const mm=$('mm');$('burg').onclick=()=>mm.classList.add('o');$('mx').onclick=()=>mm.classList.remove('o');mm.querySelectorAll('a').forEach(a=>a.onclick=()=>mm.classList.remove('o'));
-// gallery data
-const G=[['hero','Twilight residence'],['ext1','Front elevation'],['ext2','Pool terrace'],['ext3','Community aerial'],['int1','Double-height living'],['int2','Kitchen and dining'],['int3','Master suite'],['community','Lake and trails'],['intro','Arrival']];
-const rail=$('rail');
-rail.innerHTML=G.map((g,i)=>`<figure data-i="${i}"><img src="img/${g[0]}.jpg" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join('');
-const prog=()=>{const m=rail.scrollWidth-rail.clientWidth;const p=m?rail.scrollLeft/m:0;const w=100/G.length*1.6;$('prog').style.width=w+'%';$('prog').style.left=p*(100-w)+'%'};
-rail.addEventListener('scroll',()=>requestAnimationFrame(prog),{passive:true});prog();
-const step=d=>{const f=rail.querySelector('figure');rail.scrollBy({left:d*(f.offsetWidth+18),behavior:'smooth'})};
-$('rp').onclick=()=>step(-1);$('rn').onclick=()=>step(1);
-// lightbox
-let li=0;const lb=$('lb');
-const show=i=>{li=(i+G.length)%G.length;$('lbi').src='img/'+G[li][0]+'.jpg';$('lbi').alt=G[li][1];$('lbc').textContent=G[li][1]+'  ·  '+(li+1)+' / '+G.length};
-const open=i=>{show(i);lb.classList.add('o');document.body.classList.add('lock');$('lbx').focus()};const close=()=>{lb.classList.remove('o');document.body.classList.remove('lock')};
+const IC={
+ bed:'<path d="M4 30V12M4 22h30v8M34 22v-4a4 4 0 0 0-4-4H16v8"/><circle cx="10" cy="17" r="3"/>',
+ crown:'<path d="M6 28 4 12l9 7 6-11 6 11 9-7-2 16z"/><path d="M6 32h26"/>',
+ pool:'<path d="M3 29c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3"/><path d="M3 34c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3"/><path d="M13 25V8a4 4 0 0 1 8 0M25 25V8a4 4 0 0 1 8 0M13 13h12M13 19h12"/>',
+ dine:'<path d="M10 4v12a3 3 0 0 0 6 0V4M13 4v30M27 34V4c-4 2-6 7-6 13h6"/>',
+ music:'<path d="M14 28V8l18-4v20"/><circle cx="10" cy="28" r="4"/><circle cx="28" cy="24" r="4"/>',
+ lobby:'<path d="M19 4v6"/><path d="M11 10h16l-3 8H14z"/><path d="M19 18v4M8 34h22M12 34V26h14v8"/>',
+ gym:'<path d="M5 19h4v-6h3v12h-3v-6H5zM33 19h-4v-6h-3v12h3v-6h4zM12 19h14"/>',
+ meet:'<rect x="6" y="14" width="26" height="12" rx="2"/><circle cx="12" cy="9" r="3"/><circle cx="26" cy="9" r="3"/><path d="M10 26v8M28 26v8"/>',
+ tree:'<path d="M19 36V22"/><circle cx="19" cy="14" r="9"/><path d="M5 36h28"/>',
+ office:'<rect x="6" y="6" width="26" height="28"/><path d="M12 12h4M22 12h4M12 18h4M22 18h4M12 24h4M22 24h4M16 34v-5h6v5"/>',
+ desk:'<path d="M4 18h30M8 18v14M30 18v14M14 18v-8h10v8"/><path d="M16 10V6h6v4"/>',
+ shop:'<path d="M8 13h22l-2 21H10z"/><path d="M14 13a5 5 0 0 1 10 0"/>',
+ car:'<path d="M5 26v-6l4-8h20l4 8v6z"/><circle cx="11" cy="27" r="3"/><circle cx="27" cy="27" r="3"/><path d="M9 18h20"/>',
+ shield:'<path d="M19 4 7 9v9c0 8 5 13 12 15 7-2 12-7 12-15V9z"/><path d="m13 18 4 4 8-8"/>',
+ star:'<path d="M19 4l4.5 9.5 10.5 1.5-7.6 7.3 1.8 10.4L19 27.8 9.8 32.7l1.8-10.4L4 15l10.5-1.5z"/>',
+ plot:'<path d="M5 8l9-3 10 3 9-3v25l-9 3-10-3-9 3z"/><path d="M14 5v25M24 8v25"/>',
+ build:'<path d="M8 34V6h14v28M22 14h8v20M4 34h30"/><path d="M12 11h2M16 11h2M12 16h2M16 16h2M12 21h2M16 21h2M12 26h2M16 26h2"/>',
+ lift:'<rect x="8" y="4" width="22" height="30"/><path d="M19 4v30M13 14l2-3 2 3M21 11l2 3 2-3"/>',
+ pin:'<path d="M19 35s11-11 11-19a11 11 0 0 0-22 0c0 8 11 19 11 19z"/><circle cx="19" cy="16" r="4"/>',
+ coin:'<ellipse cx="19" cy="10" rx="12" ry="5"/><path d="M7 10v8c0 3 5 5 12 5s12-2 12-5v-8M7 18v8c0 3 5 5 12 5s12-2 12-5v-8"/>',
+ train:'<rect x="9" y="4" width="20" height="24" rx="5"/><path d="M9 16h20M14 33l3-5M24 33l-3-5"/><circle cx="14" cy="22" r="1.5"/><circle cx="24" cy="22" r="1.5"/>'
+};
+const ico=k=>`<svg viewBox="0 0 38 38" aria-hidden="true">${IC[k]||''}</svg>`;
+const carSvg='<svg class="car" viewBox="0 0 44 22" aria-hidden="true"><path d="M3 15c0-3 2-4 5-4.5L13 6c2-1.5 4-2 8-2h4c4 0 7 1.5 10 5l4 1.5c2 .6 3 2 3 4.5v1H3z" fill="#fff" stroke="#222" stroke-width="1"/><circle cx="11" cy="16" r="3.2" fill="#222"/><circle cx="33" cy="16" r="3.2" fill="#222"/></svg>';
+const goBtn=t=>`<a class="pill k" href="#" data-go="enquire">${t||'Get in touch'}</a>`;
+const waBtn='<a class="circ" href="https://wa.me/971502315976" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2.5 2.5 4.6 5 5l1.2-1.3 2 1-.5 1.5c-3.6.3-8.6-4.7-8.3-8.3L10 7l1 2z"/></svg></a><a class="circ" href="tel:+971502315976" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>';
+
+const P={
+'pulse-jaddaf-hotel':{
+ name:'Pulse Jaddaf Hotel',mark:'PULSE',sub:'JADDAF HOTEL',tag:'Hotel for sale',
+ tagline:'A 4-star hotel on Dubai Creek',hero:'h-hero',dock:'Sale price AED 135M · Payment terms can be discussed',dockS:'Hotel · AED 135M',
+ w1:'#cdbda3',w2:'#e6dccb',
+ facts:[['Al Khail Road','Al Jaddaf, Dubai'],['Sale price','AED 135,000,000'],['Hotel','4-star · 101 rooms'],['Building','B2 + G + 11']],
+ title:'A fully operating 4-star hotel in Al Jaddaf',
+ text:['A 101-room, 4-star hotel on Al Khail Road in Al Jaddaf, along the Dubai Creek shoreline. The building rises over 2 basements, a ground floor and 11 floors, topped by a rooftop pool and spa.','The hotel is fully operating, with Perola Restaurant and Moon Lounge, four night clubs, a fitness centre and a meeting room. Freehold for all nationalities, with payment terms open for discussion.'],
+ film:['h-lobby','Discover the hotel'],
+ gallery:[['h-hero','Hotel exterior at dusk'],['h-facade','Arched stone facade'],['h-lobby','Lobby and reception'],['h-room','Deluxe room'],['h-suite','Presidential suite'],['h-pool','Rooftop pool'],['h-restaurant','Perola Restaurant'],['h-club','Night club'],['h-creek','Al Jaddaf and Dubai Creek']],
+ numsT:'At a glance',numsC:3,numsNote:'*Estimate if managed as a standard hotel; not a guarantee of income.',
+ nums:[['bed','101','Rooms in four categories'],['star','4','Star hotel'],['plot','12,465 sq ft','Plot area (1,158 sq m)'],['build','B2+G+11','Building floors'],['dine','2 + 4','F&B outlets + night clubs'],['coin','AED 13M','Rent potential per year*']],
+ amT:'Hotel facilities',
+ am:[['bed','Rooms','h-room','Standard, Deluxe, Premiere Suite and Presidential Suite rooms, most designed in a luxury style with views of the city and the Dubai skyline. Every room has free Wi-Fi, a minibar, a flat-screen TV and luxury toiletries.'],
+     ['crown','Suites','h-suite','Premiere and Presidential Suites with spacious indoor and outdoor living space.'],
+     ['lobby','Lobby','h-lobby','A grand arrival with a crystal chandelier, golden lattice screens and a marble reception.'],
+     ['pool','Rooftop pool and spa','h-pool','A rooftop swimming pool under a steel-and-glass canopy, with spa treatments and a fitness centre.'],
+     ['dine','Perola and Moon Lounge','h-restaurant','Perola Restaurant and Moon Lounge serve international cuisine, from day to night under one roof.'],
+     ['music','Four night clubs','h-club','Four night clubs operate inside the property, with LED-lit lounges, booth seating and a colour-changing LED dance floor.'],
+     ['meet','Meeting room','h-suite','A meeting room, concierge, tour bookings and restaurant reservations for guests.']],
+ extra:()=>`
+ <section class="split">
+  <div class="tx rv"><span class="lbl">The plot</span><h2 class="t">Freehold for all nationalities</h2>
+   <p>A private-title plot with no affected or setback area, zoned for commercial, office, residential or hotel use.</p>
+   <div class="kv"><div><span>Plot number</span><b>3261072, Al Jaddaf</b></div><div><span>Plot area</span><b>12,465 sq ft (1,158.04 sq m)</b></div><div><span>Title</span><b>Freehold, private title</b></div><div><span>Zoning</span><b>RC2/15 · FAR B2+G+11</b></div><div><span>Permitted use</span><b>Commercial, offices, residential or hotel</b></div><div><span>Status</span><b>Fully operating</b></div></div>
+  </div>
+  <div class="ph"><img src="img/h-facade.jpg" alt="Arched stone facade of the hotel" loading="lazy"></div>
+ </section>
+ <section class="split dark rev">
+  <div class="ph"><img src="img/h-pool.jpg" alt="Rooftop pool" loading="lazy"></div>
+  <div class="tx rv"><span class="lbl">Investment</span><h2 class="t">The investment case</h2>
+   <div class="big"><div><b>AED 13M</b><span>Rent potential per year, if managed as a standard hotel</span></div><div><b>AED 135M</b><span>Selling price, open for discussion</span></div><div><b>~9.6%</b><span>Indicative gross yield</span></div></div>
+   <p>Indicative gross yield of about 9.6% on the sale price (AED 13M / AED 135M). Payment terms can be discussed.</p>
+   <p class="note">Rent potential is an estimate and not a guarantee of income.</p>
+   <div class="acts"><a class="pill w" href="#" data-go="enquire">Make an offer</a></div>
+  </div>
+ </section>
+ <section class="split">
+  <div class="tx rv"><span class="lbl">Good to know</span><h2 class="t">Operations</h2>
+   <div class="kv"><div><span>Check-in</span><b>2:00 PM</b></div><div><span>Check-out</span><b>12:00 PM</b></div><div><span>Languages</span><b>English, Arabic, Russian, French, Hindi, Burmese, Urdu</b></div><div><span>Pets</span><b>Not allowed</b></div><div><span>Also on site</span><b>Concierge, tour bookings, restaurant reservations</b></div></div>
+  </div>
+  <div class="ph"><img src="img/h-restaurant.jpg" alt="Perola Restaurant" loading="lazy"></div>
+ </section>`,
+ locT:'Close to everything',locImg:'h-creek',
+ stops:[['The hotel','Al Jaddaf'],['11 min','DXB Airport'],['12 min','Dubai Mall'],['24 min','Palm Jumeirah']],
+ near:[['Dubai International Airport (DXB)','11 min'],['Dubai Mall','12 min'],['Burj Al Arab','22 min'],['Palm Jumeirah','24 min'],['The Walk JBR','27 min'],['Al Maktoum International Airport','45 min']],
+ nearNote:'Approximate driving times from the hotel.',
+ life:['h-club','Nightlife on site','Day to night, under one roof','Four night clubs with LED-lit lounges and a colour-changing dance floor operate alongside the rooms, dining and leisure facilities.'],
+ faq:[['What is the sale price?','AED 135 million. Payment terms can be discussed.'],['Is the hotel operating?','Yes. It is a fully operating 4-star hotel with 101 rooms and four night clubs on site.'],['Can foreign nationals buy it?','Yes. The property is freehold for all nationalities, on a private title with no setback area.'],['What is the building made up of?','2 basements, a ground floor and 11 floors, with a rooftop pool and spa.'],['What income could it generate?','Rent potential is estimated at AED 13 million a year if managed as a standard hotel, an indicative gross yield of about 9.6%. This is an estimate, not a guarantee of income.'],['How do I arrange a viewing?','Call or WhatsApp +971 50 231 5976 (UAE) or +91 79943 64977 (India), or email Hafeez@hholding.co.in.']]
+},
+'bay-gate-tower':{
+ name:'Bay Gate Tower',mark:'BAY GATE',sub:'TOWER · BUSINESS BAY',tag:'Office tower for sale',
+ tagline:'Grade A offices at the gateway to Business Bay',hero:'t-hero',dock:'Selling price AED 1.5 billion',dockS:'Office tower · AED 1.5B',
+ w1:'#c3c8cf',w2:'#e0e3e7',
+ facts:[['Al Mustaqbal Street','Business Bay, Dubai'],['Selling price','AED 1.5 billion'],['Height','54 storeys · 221 m'],['Net area','572,909 sq ft']],
+ title:'A landmark for headquarters',
+ text:['Set at the entrance to Business Bay, directly opposite the metro station and moments from Sheikh Zayed Road, which carries about 350,000 vehicles a day. Designed to set new benchmarks for commercial office space in Dubai, to a very high specification.','Sky and winter gardens, a Fitness First podium, ground-floor retail and more than 1,000 parking spaces make it a complete address for business.'],
+ film:['t-dropoff','Discover the tower'],
+ gallery:[['t-hero','Bay Gate Tower at dusk'],['t-facade','Glass and fin facade'],['t-dropoff','Formal drop-off'],['t-lobby','12 m lobby'],['t-office','Open office floor'],['t-fitout','Fitted office'],['t-wintergarden','Winter garden'],['t-pool','Podium pool'],['t-location','Business Bay'],['t-newfacade','New facade concept']],
+ numsT:'Bay Gate Tower in numbers',numsC:4,
+ nums:[['build','54','Storeys, 221 m'],['office','2,000+ sq ft','Smallest offices'],['lift','15','Destination-controlled elevators'],['car','1,000+','Parking spaces over 14 levels'],['plot','14,265 sq ft','Full floor'],['desk','13,011 sq ft','Typical tower floor, net'],['tree','10,240 sq ft','Winter garden floors, net'],['train','300 m','To the metro station']],
+ amT:'Life in the tower',
+ am:[['lobby','12 m lobby','t-lobby','A lobby with a 12 m ceiling, 10 high-speed lifts, 3 podium lifts and a glass panoramic lift.'],
+     ['car','Formal drop-off','t-dropoff','A formal drop-off along a runway flanked by water features, with valet parking and access control.'],
+     ['desk','Open office floors','t-office','Open, column-efficient floor plates of up to 14,265 sq ft, available as half or full floors.'],
+     ['office','Fitted offices','t-fitout','Space plans from 92 to 166 seats on a single-user floor, with a business centre and serviced offices on site.'],
+     ['tree','Winter gardens','t-wintergarden','Four-storey winter gardens bring planting and daylight into the heart of the tower.'],
+     ['gym','Fitness First','t-pool','Gym, pool and classes via the podium (paid access), plus a luxury health club.'],
+     ['shop','Retail and banking','t-hero','CALO, Maestro Pizza, Maison Beauté and BoBarber on the ground floor, with United Bank Limited, Banque Misr and ATMs.'],
+     ['shield','Building systems','t-facade','Intelligent lighting, access control and CCTV, with professional building management.']],
+ extra:()=>`
+ <section class="split dark">
+  <div class="tx rv"><span class="lbl">The opportunity</span><h2 class="t">Renovate. Re-face. Rebrand. Sell.</h2>
+   <p>An iconic tower at the entrance to Business Bay, ready for a new facade, a new identity and a fresh launch to the market.</p>
+   <div class="big"><div><b>AED 5,000</b><span>Per sq ft target sale price after renovation (concept)</span></div><div><b>AED 1.5B</b><span>Selling price today</span></div><div><b>572,909</b><span>Sq ft net area</span></div></div>
+   <div class="three"><div><h3>Renovate</h3><p>Modernise the lobby, floors and building systems to a new Grade A standard.</p></div><div><h3>New facade</h3><p>Re-clad and relight the tower so it reads as a fresh landmark from Sheikh Zayed Road.</p></div><div><h3>Rebrand and sell</h3><p>Launch under a new name and sell floors with a payment plan buyers can afford.</p></div></div>
+   <p class="note">Concept figures for discussion. Final price and payment-plan terms to be confirmed. The facade image is a concept.</p>
+  </div>
+  <div class="ph"><img src="img/t-newfacade.jpg" alt="Concept of the tower with a new facade" loading="lazy"></div>
+ </section>
+ <section class="split rev" style="--sb:#f6f5f3">
+  <div class="ph"><img src="img/t-office.jpg" alt="Open office floor with skyline view" loading="lazy"></div>
+  <div class="tx rv"><span class="lbl">Floors and space</span><h2 class="t">Flexible floors, built for any business</h2>
+   <table class="tbl"><thead><tr><th>Floors</th><th class="n">Net sq ft</th><th class="n">Gross sq ft</th></tr></thead><tbody>
+    <tr><td>Ground floor</td><td class="n">12,928</td><td class="n">39,044</td></tr>
+    <tr><td>Standard floors (F10–16, F20–25, F29–32, F36–41, F45–48)</td><td class="n">13,011</td><td class="n">16,598</td></tr>
+    <tr><td>Winter garden floors (F17–19, F26–28, F33–35, F42–44)</td><td class="n">10,240</td><td class="n">13,724</td></tr>
+    <tr><td>Roof R1 to R3</td><td class="n">25,360</td><td class="n">35,004</td></tr></tbody></table>
+   <span class="lbl" style="display:block;margin-top:30px">Space planning options</span>
+   <div class="seg" role="tablist" id="seg"></div>
+   <div class="bars" id="bars"></div>
+   <p class="note" id="segn"></p>
+  </div>
+ </section>
+ <section class="loc" style="padding-bottom:clamp(60px,7vw,100px)">
+  <span class="lbl rv">The connection</span>
+  <h2 class="t st rv">Abu Dhabi to Business Bay by train and metro</h2>
+  <div class="tl rv" style="--n:5" data-stops='[["MBZ City","Abu Dhabi"],["Al Yalayis","Etihad Rail, ~64 min"],["Golf Estates","Metro Red Line"],["Business Bay","Tower, 300 m"],["DIFC","~5 min"]]'></div>
+  <div class="wrap"><p class="note" style="text-align:center;margin-top:30px;max-width:760px;margin-left:auto;margin-right:auto">Etihad Rail from about AED 39, then the Red Line to Business Bay with no change of train. Planned for around 2030: a high-speed line at up to 350 km/h, about 30 minutes between the two cities (opening date not confirmed). Times approximate.</p></div>
+ </section>`,
+ locT:'In the centre of it all',locImg:'t-location',
+ stops:[['The tower','Business Bay'],['300 m','Dubai Metro'],['1.5 km','Burj Khalifa'],['3.7 km','DIFC']],
+ near:[['Dubai Metro','300 m'],['Burj Khalifa','1.5 km'],['DIFC','3.7 km'],['Burj Al Arab','9.4 km'],['Dubai Airport','11.9 km'],['Dubai Marina','17 km']],
+ nearNote:'Approximate distances.',
+ life:['t-wintergarden','Winter gardens','Space to think','Four-storey gardens, a Fitness First podium and retail at the door: everything a headquarters team needs, inside one tower.'],
+ faq:[['What is the selling price?','AED 1.5 billion for the tower.'],['How big is the tower?','54 storeys and 221 m high, with about 572,909 sq ft net area and full floors of up to 14,265 sq ft.'],['What are the floor options?','Standard floors of 13,011 sq ft net and winter garden floors of 10,240 sq ft net, with offices from 2,000+ sq ft as half or full floors.'],['How much parking is there?','More than 1,000 spaces over 14 levels, with valet parking.'],['How close is the metro?','About 300 m, a 5-minute walk to the Business Bay metro station on the Red Line.'],['How do I arrange a viewing?','Call or WhatsApp +971 50 231 5976 (Dubai) or +91 79943 64977 (India), or email Hafeez@hholding.co.in.']]
+},
+'springs-luxe-estate':{
+ name:'Springs Luxe Estate',mark:'SPRINGS',sub:'LUXE ESTATE',tag:'Concept',
+ tagline:'A contemporary villa community in concept',hero:'hero',dock:'A villa community concept by H Holding',dockS:'Villa concept',
+ w1:'#cdbfa5',w2:'#e3d9c6',
+ facts:[['Concept','Villa community'],['Homes','4 to 6 bedroom villas'],['Location','Dubai, to be announced'],['Status','Proposed']],
+ title:'Where the desert meets the water',
+ text:['Springs Luxe Estate is a proposed community of contemporary villas set around a landscaped lake, with private pool terraces, shaded avenues, parks and waterside trails.','Designs, amenities and details are a concept and subject to change. Register your interest to hear more as plans develop.'],
+ film:['ext1','Discover the concept'],
+ gallery:[['hero','Twilight residence'],['ext1','Front elevation'],['ext2','Pool terrace'],['ext3','Community aerial'],['int1','Double-height living'],['int2','Kitchen and dining'],['int3','Master suite'],['community','Lake and trails'],['intro','Arrival']],
+ extra:()=>'',
+ life:['community','Springs Luxe Estate','Where life finds you','A community planned around a central lake, with palm-lined avenues, parks, trails, a residents’ clubhouse and everyday retail within the gates.']
+}};
+
+const heroHtml=p=>`<div class="hero single"><div class="sl on"><img class="bg" src="img/${p.hero}.jpg" alt="${p.name}"></div>
+ <div class="hc"><span class="tag">${p.tag}</span><div class="mark"><b>${p.mark}</b><span>${p.sub}</span></div><p class="h1">${p.tagline}</p><a class="pill w" href="#" data-go="x-intro">Explore</a></div>
+ <span class="ill">Illustrative image</span></div>`;
+const project=(id,p)=>{
+ let h=heroHtml(p);
+ h+=`<section class="intro" data-anchor="x-intro" style="--w1:${p.w1};--w2:${p.w2}"><div class="wrap g"><div class="facts rv">${p.facts.map(f=>`<div><p class="lbl">${f[0]}</p><p class="v">${f[1]}</p></div>`).join('')}</div>
+  <div class="rv"><h2 class="t">${p.title}</h2>${p.text.map(t=>`<p class="txt">${t}</p>`).join('')}<div class="acts">${goBtn()}${waBtn}</div></div></div></section>`;
+ h+=`<section class="film"><div class="wrap"><div class="fr rv" data-lb="0" role="button" tabindex="0" aria-label="Open gallery"><img src="img/${p.film[0]}.jpg" alt="" loading="lazy"><span><svg viewBox="0 0 12 12" width="12" height="12" fill="#fff"><path d="M2 1l9 5-9 5z"/></svg>${p.film[1]}</span></div></div></section>`;
+ h+=`<section class="bro"><div class="wrap"><div class="g"><div class="side rv"><div class="mk">${p.mark}</div><div class="sub">${p.sub}</div><a class="pill o" href="#" data-go="enquire"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2 13h12"/></svg>Brochure</a></div>
+  <div class="rv"><div class="rail">${p.gallery.map((g,i)=>`<figure data-lb="${i}"><img src="img/${g[0]}.jpg" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join('')}</div></div></div>
+  <div class="ctl"><div class="prog"><i></i></div><button class="ar rp" aria-label="Previous image">&larr;</button><button class="ar n rn" aria-label="Next image">&rarr;</button></div></div></section>`;
+ if(p.nums)h+=`<section class="nums"><div class="wrap"><h2 class="t st rv">${p.numsT}</h2><div class="ng rv" style="--c:${p.numsC}">${p.nums.map(n=>`<div>${ico(n[0])}<b>${n[1]}</b><span>${n[2]}</span></div>`).join('')}</div>${p.numsNote?`<p class="note" style="text-align:center;margin-top:30px">${p.numsNote}</p>`:''}</div></section>`;
+ if(p.am)h+=`<section class="am"><div class="wrap"><h2 class="t st rv">${p.amT}</h2><div class="tabs rv" role="tablist">${p.am.map((a,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-i="${i}">${ico(a[0])}<span>${a[1]}</span></button>`).join('')}</div><p class="desc"></p><div class="stage rv"><div><img class="ai" alt=""></div><div><img class="an" alt="" aria-hidden="true"></div></div></div></section>`;
+ h+=p.extra();
+ if(p.locT)h+=`<section class="loc"><span class="lbl rv">Location</span><h2 class="t st rv">${p.locT}</h2><div class="tl rv" style="--n:${p.stops.length}" data-stops='${JSON.stringify(p.stops)}'></div>
+  <div class="mapimg rv"><img src="img/${p.locImg}.jpg" alt="" loading="lazy"><div class="near"><h3>From the property</h3><ul>${p.near.map(n=>`<li><span>${n[0]}</span><b>${n[1]}</b></li>`).join('')}</ul><p>${p.nearNote}</p></div></div></section>`;
+ h+=`<section class="life"><img src="img/${p.life[0]}.jpg" alt="" loading="lazy"><div class="p rv"><span class="lbl">${p.life[1]}</span><h2 class="t">${p.life[2]}</h2><p class="x">${p.life[3]}</p><a class="pill w" href="#" data-go="enquire">Enquire</a></div></section>`;
+ if(p.faq)h+=`<section class="faq"><div class="wrap g"><h2 class="t rv">FAQs</h2><div class="rv">${p.faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div></div></section>`;
+ return h;
+};
+const home=()=>`<div class="hero" id="hhero">
+ <div class="sl on"><img class="bg" src="img/h-hero.jpg" alt="Pulse Jaddaf Hotel"><div class="hc"><span class="tag">Hotel for sale · AED 135M</span><div class="mark"><b>PULSE</b><span>JADDAF HOTEL</span></div><p class="h1">A 4-star hotel on Dubai Creek</p><a class="pill w" href="#pulse-jaddaf-hotel">Explore</a></div></div>
+ <div class="sl"><img class="bg" src="img/t-hero.jpg" alt="Bay Gate Tower"><div class="hc"><span class="tag">Office tower for sale · AED 1.5B</span><div class="mark"><b>BAY GATE</b><span>TOWER · BUSINESS BAY</span></div><p class="h1">Grade A offices at the gateway to Business Bay</p><a class="pill w" href="#bay-gate-tower">Explore</a></div></div>
+ <div class="dots" role="tablist"><button role="tab" aria-selected="true" aria-label="Pulse Jaddaf Hotel" data-d="0"><i></i></button><button role="tab" aria-selected="false" aria-label="Bay Gate Tower" data-d="1"><i></i></button></div>
+ <span class="ill">Illustrative images</span></div>
+ <section class="props"><div class="wrap"><h2 class="t st rv">Properties for sale</h2><p class="sub rv">Two landmark Dubai assets, offered directly by H Holding. Payment terms can be discussed.</p>
+ <div class="pg">
+  <a class="pc rv" href="#pulse-jaddaf-hotel"><img src="img/h-hero.jpg" alt="Pulse Jaddaf Hotel" loading="lazy"><span class="tagc">Hotel</span><div class="c"><span class="k">Al Jaddaf, Dubai</span><h3>Pulse Jaddaf Hotel</h3><ul><li>4-star</li><li>101 rooms</li><li>B2+G+11</li><li>Freehold</li></ul><div class="pr"><b>AED 135M</b><span class="pill ow" style="min-height:38px;padding:0 20px">Explore</span></div></div></a>
+  <a class="pc rv" href="#bay-gate-tower"><img src="img/t-hero.jpg" alt="Bay Gate Tower" loading="lazy"><span class="tagc">Office tower</span><div class="c"><span class="k">Business Bay, Dubai</span><h3>Bay Gate Tower</h3><ul><li>54 storeys</li><li>221 m</li><li>572,909 sq ft net</li><li>1,000+ parking</li></ul><div class="pr"><b>AED 1.5B</b><span class="pill ow" style="min-height:38px;padding:0 20px">Explore</span></div></div></a>
+  <a class="pc wide rv" href="#springs-luxe-estate"><img src="img/hero.jpg" alt="Springs Luxe Estate concept" loading="lazy"><span class="tagc">Concept</span><div class="c"><span class="k">Villa community concept</span><h3>Springs Luxe Estate</h3><ul><li>4 to 6 bedroom villas</li><li>Lake and parks</li></ul><div class="pr"><b>Register interest</b><span class="pill ow" style="min-height:38px;padding:0 20px">Explore</span></div></div></a>
+ </div></div></section>
+ <section class="prem" data-anchor="about"><div class="wrap"><h2 class="t st rv">A diversified Dubai business group</h2><p class="sub rv">H Holding Real Estate is the property arm of H Holding Enterprises, with activities across international trade, real estate and infrastructure.</p>
+  <div class="ng k3 rv" style="--c:3"><div>${ico('star')}<b>30</b><span>Years of founder experience</span></div><div>${ico('build')}<b>3</b><span>Group divisions</span></div><div>${ico('pin')}<b>Dubai</b><span>Assets in prime locations</span></div></div>
+  <div class="acts" style="justify-content:center"><a class="pill k" href="#" data-go="enquire">Get in touch</a></div></div></section>
+ <section class="life"><img src="img/t-location.jpg" alt="" loading="lazy"><div class="p rv"><span class="lbl">Why Dubai</span><h2 class="t">Invest where the world does business</h2><p class="x">A global hub with strong demand for hotels and Grade A offices, freehold ownership for all nationalities in designated areas, and world-class transport links.</p><a class="pill w" href="#" data-go="enquire">Speak to us</a></div></section>`;
+
+$('v-home').innerHTML=home();
+for(const id in P)$('v-'+id).innerHTML=project(id,P[id]);
+
+document.querySelectorAll('.tl').forEach(tl=>{
+ const st=JSON.parse(tl.dataset.stops),n=st.length;
+ tl.innerHTML=carSvg+st.map((s,i)=>`<div data-i="${i}" class="${i?'':'on'}"><p>${s[0]}</p><i></i><small>${s[1]}</small></div>`).join('');
+ const car=tl.querySelector('.car'),ds=[...tl.querySelectorAll('div')];let ci=0,tm=null;
+ const mv=i=>{ci=i;ds.forEach((d,k)=>d.classList.toggle('on',k===i));car.style.left=`calc(20px + (100% - 40px) * ${(i+.5)/n})`};
+ mv(0);ds.forEach(d=>d.onclick=()=>mv(+d.dataset.i));
+ const rd=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!tm&&!rd)tm=setInterval(()=>mv((ci+1)%n),2200);if(!e.isIntersecting&&tm){clearInterval(tm);tm=null}}),{threshold:.4});tio.observe(tl);
+});
+
+document.querySelectorAll('.view').forEach(v=>{
+ const p=P[v.dataset.view];if(!p||!p.am)return;
+ const am=v.querySelector('.am'),tabs=[...am.querySelectorAll('.tab')],desc=am.querySelector('.desc'),ai=am.querySelector('.ai'),an=am.querySelector('.an');
+ let tok=0;
+ const set=i=>{const a=p.am[i],n=p.am[(i+1)%p.am.length],t=++tok;tabs.forEach((b,k)=>b.setAttribute('aria-selected',k===i));desc.textContent=a[3];ai.style.opacity=0;setTimeout(()=>{if(t!==tok)return;ai.src='img/'+a[2]+'.jpg';ai.alt=a[1];ai.style.opacity=1},180);an.src='img/'+n[2]+'.jpg'};
+ tabs.forEach(b=>b.onclick=()=>set(+b.dataset.i));set(0);
+});
+
+const SP=[['80% open',166,[['Cellular offices',21,'2,598'],['Workstations',49,'5,875'],['Circulation',14,'1,756'],['Service / meeting',16,'1,870']],'Typical floor: 12,099 sq ft office area. 20 cellular offices, 130 workstations, 2 meeting rooms.'],
+ ['20% open',92,[['Cellular offices',52,'6,276'],['Workstations',15,'1,821'],['Circulation',17,'2,061'],['Service / meeting',16,'1,941']],'Typical floor: 12,099 sq ft office area. 46 cellular offices, 30 workstations, 2 meeting rooms.'],
+ ['Winter garden',133,[['Cellular offices',13,'1,252'],['Workstations',52,'4,834'],['Circulation',15,'1,420'],['Service / meeting',20,'1,823']],'Winter garden floor: 9,329 sq ft office area plus a 2,748 sq ft winter garden. 5 cellular offices, 90 workstations, 5 meeting rooms.']];
+const seg=$('seg');
+if(seg){seg.innerHTML=SP.map((s,i)=>`<button role="tab" aria-selected="${i===0}" data-i="${i}">${s[0]} · ${s[1]} seats</button>`).join('');
+ const sh=i=>{const s=SP[i];[...seg.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));$('bars').innerHTML=s[2].map(r=>`<div><span>${r[0]}</span><i><b style="width:${r[1]}%"></b></i><em>${r[1]}% · ${r[2]}</em></div>`).join('');$('segn').textContent=s[3]+' Single-user floor; areas approximate, from the developer’s brochure.'};
+ [...seg.children].forEach(b=>b.onclick=()=>sh(+b.dataset.i));sh(0);}
+
+let LG=[],li=0;const lb=$('lb');
+const show=i=>{li=(i+LG.length)%LG.length;$('lbi').src='img/'+LG[li][0]+'.jpg';$('lbi').alt=LG[li][1];$('lbc').textContent=LG[li][1]+'  ·  '+(li+1)+' / '+LG.length};
+const open=(gal,i)=>{LG=gal;show(i);lb.classList.add('o');document.body.classList.add('lock');$('lbx').focus()};
+const close=()=>{lb.classList.remove('o');document.body.classList.remove('lock')};
+$('lbx').onclick=close;$('lbp').onclick=()=>show(li-1);$('lbn').onclick=()=>show(li+1);
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
-rail.querySelectorAll('figure').forEach(f=>f.onclick=()=>open(+f.dataset.i));
-$('disc').onclick=()=>open(0);$('lbx').onclick=close;$('lbp').onclick=()=>show(li-1);$('lbn').onclick=()=>show(li+1);
 addEventListener('keydown',e=>{if(!lb.classList.contains('o'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(li+1);if(e.key==='ArrowLeft')show(li-1)});
-// amenities
-const IC={pool:'<path d="M3 29c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3"/><path d="M3 34c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3"/><path d="M13 25V8a4 4 0 0 1 8 0M25 25V8a4 4 0 0 1 8 0M13 13h12M13 19h12"/>',lake:'<path d="M3 24c5 0 5-4 10-4s5 4 10 4 5-4 10-4"/><path d="M3 31c5 0 5-4 10-4s5 4 10 4 5-4 10-4"/><circle cx="27" cy="10" r="4"/>',club:'<path d="M4 34h30M7 34V16l12-8 12 8v18"/><path d="M15 34V24h8v10"/>',chef:'<path d="M11 20a6 6 0 1 1 3-11 6 6 0 0 1 10 0 6 6 0 1 1 3 11v12H11z"/><path d="M11 27h16"/>',suite:'<path d="M4 30V12M4 22h30v8M34 22v-4a4 4 0 0 0-4-4H16v8"/><circle cx="10" cy="17" r="3"/>',plan:'<path d="M5 8l9-3 10 3 9-3v25l-9 3-10-3-9 3z"/><path d="M14 5v25M24 8v25"/>',gym:'<path d="M5 19h4v-6h3v12h-3v-6H5zM33 19h-4v-6h-3v12h3v-6h4zM12 19h14"/>',safe:'<path d="M19 4 7 9v9c0 8 5 13 12 15 7-2 12-7 12-15V9z"/><path d="m13 18 4 4 8-8"/>'};
-const AM=[['pool','Private infinity pools','ext2','Every villa opens onto its own pool terrace in travertine, framed by palms and garden lighting for long evenings outdoors.'],['lake','Lake and waterside trails','community','A landscaped lake sits at the heart of the community, circled by shaded walking and cycling trails.'],['club','Residents’ clubhouse','int1','A clubhouse for dining, events and gatherings, designed with the same calm, light-filled interiors as the villas.'],['chef','Chef’s kitchens','int2','Open kitchens with marble islands, integrated appliances and direct access to garden dining.'],['suite','Master suites','int3','Generous bedroom suites with garden views, walk-in wardrobes and spa-style bathrooms.'],['plan','Masterplanned living','ext3','Palm-lined boulevards, roundabouts and parks connect every cluster of villas to the lake and amenities.'],['gym','Fitness and wellness','hero','Gym, yoga lawns and wellness facilities a short walk from every home.'],['safe','Gated security','ext1','Controlled entry and round-the-clock security across the whole community.']];
-let ai=0;
-$('tabs').innerHTML=AM.map((a,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-i="${i}"><svg viewBox="0 0 38 38" aria-hidden="true">${IC[a[0]]}</svg><span>${a[1]}</span></button>`).join('');
-const setA=i=>{ai=i;const a=AM[i],n=AM[(i+1)%AM.length];$('tabs').querySelectorAll('.tab').forEach((b,k)=>b.setAttribute('aria-selected',k===i));$('adesc').textContent=a[3];const im=$('aimg');im.style.opacity=0;setTimeout(()=>{im.src='img/'+a[2]+'.jpg';im.alt=a[1];im.style.opacity=1},200);$('anext').src='img/'+n[2]+'.jpg'};
-$('tabs').querySelectorAll('.tab').forEach(b=>b.onclick=()=>setA(+b.dataset.i));setA(0);
-// floor plans
-const T=[['4 bedroom villa','4,250','AED 3.85M',4,5],['5 bedroom villa','5,600','AED 4.90M',5,6],['6 bedroom villa','7,450','AED 6.75M',6,7]];
-$('sel').innerHTML=T.map((t,i)=>`<button role="tab" aria-selected="${i===0}" data-i="${i}">${t[0]}</button>`).join('');
-const spec=i=>{const t=T[i];$('spec').innerHTML=`<div><span>Type</span><b>${t[0]}</b></div><div><span>Built-up area</span><b>${t[1]} sq ft*</b></div><div><span>Bedrooms</span><b>${t[3]}</b></div><div><span>Bathrooms</span><b>${t[4]}</b></div><div><span>Starting from</span><b>${t[2]}*</b></div>`};
-$('sel').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('sel').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));spec(+b.dataset.i)});spec(0);
-document.querySelectorAll('.fp .fl button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fp .fl button').forEach(x=>x.setAttribute('aria-selected',x===b));$('fpi').src='img/fp'+b.dataset.f+'.jpg'});
-// location
-const N=[['Golf club and mall','5 min'],['Schools and hospital','5 min'],['Dubai Marina','15 min'],['Downtown Dubai','15 min'],['DXB Airport','25 min'],['Al Maktoum Intl Airport','25 min']];
-$('near').innerHTML=N.map(n=>`<li><span>${n[0]}</span><b>${n[1]}</b></li>`).join('');
-const tl=$('tl'),car=$('car');const stops=[...tl.querySelectorAll('div')];let ci=0;
-const moveCar=i=>{ci=i;stops.forEach((s,k)=>s.classList.toggle('on',k===i));car.style.left=(12.5+25*i)+'%'};
-stops.forEach(s=>s.onclick=()=>moveCar(+s.dataset.i));
-let tmr=null;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!tmr&&!reduce)tmr=setInterval(()=>moveCar((ci+1)%4),2200);if(!e.isIntersecting&&tmr){clearInterval(tmr);tmr=null}}),{threshold:.4});tio.observe(tl);
-// faq
-const Q=[['What is the status of Springs Luxe Estate?','Springs Luxe Estate is an upcoming villa community by H Holding Real Estate. Register your interest to receive launch details first.'],['What property types are available?','Contemporary 4, 5 and 6-bedroom standalone villas, each with a private garden and pool terrace.'],['What is the payment plan?','A 60/40 plan: 60% during construction and 40% on handover. Contact our team for the full schedule.'],['When is the expected handover?','Handover is planned for December 2028.'],['What amenities are in the community?','A central lake with trails, parks, a residents’ clubhouse, fitness facilities, retail and gated 24/7 security.'],['Can international buyers purchase?','Yes. Buyers from anywhere in the world are welcome, and our team will guide you through every step.']];
-$('faqs').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
-// form
+document.querySelectorAll('.view').forEach(v=>{
+ const p=P[v.dataset.view];if(!p)return;
+ v.querySelectorAll('[data-lb]').forEach(el=>{const f=()=>open(p.gallery,+el.dataset.lb);el.addEventListener('click',f);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
+ const rail=v.querySelector('.rail');if(!rail)return;const bar=v.querySelector('.prog i');const n=p.gallery.length,w=Math.min(100,100/n*1.6);bar.style.width=w+'%';
+ const pr=()=>{const m=rail.scrollWidth-rail.clientWidth;bar.style.left=(m?rail.scrollLeft/m:0)*(100-w)+'%'};
+ rail.addEventListener('scroll',()=>requestAnimationFrame(pr),{passive:true});
+ const step=d=>{const fg=rail.querySelector('figure');rail.scrollBy({left:d*(fg.offsetWidth+18),behavior:'smooth'})};
+ v.querySelector('.rp').onclick=()=>step(-1);v.querySelector('.rn').onclick=()=>step(1);
+});
+
+const hh=$('hhero');let hs=0,ht=null;const rdm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slide=i=>{hs=i;hh.querySelectorAll('.sl').forEach((s,k)=>s.classList.toggle('on',k===i));hh.querySelectorAll('.dots button').forEach((b,k)=>b.setAttribute('aria-selected',k===i))};
+const auto=()=>{clearInterval(ht);if(!rdm)ht=setInterval(()=>slide((hs+1)%2),7000)};
+hh.querySelectorAll('.dots button').forEach(b=>b.onclick=()=>{slide(+b.dataset.d);auto()});auto();
+
+const views=['home',...Object.keys(P)];
+const CTIMG={'home':'t-lobby','pulse-jaddaf-hotel':'h-lobby','bay-gate-tower':'t-lobby','springs-luxe-estate':'intro'};
+const PP={'pulse-jaddaf-hotel':'Pulse Jaddaf Hotel','bay-gate-tower':'Bay Gate Tower','springs-luxe-estate':'Springs Luxe Estate (concept)'};
+const nav=$('nav');const onS=()=>nav.classList.toggle('s',scrollY>innerHeight*.75);
+let cur='';
+const route=()=>{const h=location.hash.slice(1);const v=views.includes(h)?h:'home';if(v===cur)return;cur=v;
+ document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.dataset.view===v));
+ document.querySelectorAll('.nav ul a[data-v]').forEach(a=>a.classList.toggle('cur',a.dataset.v===v));
+ const p=P[v];$('dml').textContent=p?p.mark:'H HOLDING';const sm=matchMedia('(max-width:600px)').matches;$('dmid').textContent=p?(sm?p.dockS:p.dock):(sm?'2 properties for sale':'Hotel AED 135M · Office tower AED 1.5B');
+ $('ctimg').src='img/'+CTIMG[v]+'.jpg';if(PP[v])$('pp').value=PP[v];waLink();
+ document.title=(p?p.name+' | ':'')+'H Holding Real Estate';
+ $('mm').classList.remove('o');window.scrollTo(0,0);onS()};
+
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();const k=a.dataset.go;$('mm').classList.remove('o');
+ if(k==='about'){if(cur!=='home')location.hash='home';setTimeout(()=>document.querySelector('[data-anchor="about"]').scrollIntoView({behavior:'smooth'}),60);return}
+ const el=document.getElementById(k)||document.querySelector(`.view.on [data-anchor="${k}"]`);el&&el.scrollIntoView({behavior:'smooth'})});
+
+addEventListener('scroll',onS,{passive:true});
+$('burg').onclick=()=>$('mm').classList.add('o');$('mx').onclick=()=>$('mm').classList.remove('o');
+$('mm').querySelectorAll('a[href^="#"]:not([data-go])').forEach(a=>a.addEventListener('click',()=>$('mm').classList.remove('o')));
+const dk=$('dock'),ch=$('chat'),vis=new Set();
+const dio=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));const h=vis.size>0;dk.classList.toggle('hide',h);ch.classList.toggle('hide',h)},{threshold:.12});
+dio.observe($('enquire'));dio.observe(document.querySelector('footer'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
 const C=[['+971','United Arab Emirates'],['+91','India'],['+966','Saudi Arabia'],['+974','Qatar'],['+965','Kuwait'],['+968','Oman'],['+973','Bahrain'],['+60','Malaysia'],['+65','Singapore'],['+44','United Kingdom'],['+1','United States / Canada'],['+49','Germany'],['+33','France'],['+7','Russia'],['+86','China'],['+92','Pakistan'],['+20','Egypt'],['+61','Australia']];
 $('cc').innerHTML=C.map(c=>`<option value="${c[0]}">${c[0]}</option>`).join('');
-$('co').innerHTML='<option value="">Select</option>'+C.map(c=>`<option>${c[1]}</option>`).join('')+'<option>Other</option>';
+function waLink(){const t=`Hello H Holding, I am interested in ${$('pp').value}. I would like to: ${$('iq').value.toLowerCase()}.`+($('fn').value?` Name: ${$('fn').value} ${$('ln').value}.`:'')+($('ms').value?` ${$('ms').value}`:'');$('wa').href='https://wa.me/971502315976?text='+encodeURIComponent(t)}
+['pp','iq','fn','ln','ms'].forEach(k=>$(k).addEventListener('input',waLink));
 $('form').addEventListener('submit',e=>{e.preventDefault();const fn=$('fn').value.trim(),em=$('em').value.trim();let m='';
- if(!fn||!$('ln').value.trim())m='Please enter your full name.';else if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))m='Please enter a valid email.';else if($('ph').value.replace(/\D/g,'').length<6)m='Please enter your mobile number.';else if(!$('co').value)m='Please select your country.';else if(!$('ok').checked)m='Please accept to be contacted.';
- $('err').textContent=m;if(m)return;$('form').style.display='none';$('done').style.display='block';$('dt').textContent=`${fn}, thank you for your interest in Springs Luxe Estate. Our sales team will contact you at ${em}.`;$('done').focus()});
-$('nf').addEventListener('submit',e=>{e.preventDefault();const v=$('ne').value.trim();$('nm').textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?'Thank you for subscribing (demo).':'Please enter a valid email.'});
-const dk=$('dock'),ch=$('chat');const vis=new Set();const dio=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));const h=vis.size>0;dk.classList.toggle('hide',h);ch.classList.toggle('hide',h)},{threshold:.15});dio.observe($('enquire'));dio.observe(document.querySelector('footer'));
-// preload amenity images
-AM.forEach(a=>{const i=new Image();i.src='img/'+a[2]+'.jpg'});
-// reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+ if(!fn||!$('ln').value.trim())m='Please enter your full name.';else if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))m='Please enter a valid email.';else if($('ph').value.replace(/\D/g,'').length<6)m='Please enter your mobile number.';else if(!$('ok').checked)m='Please agree to be contacted.';
+ $('err').textContent=m;if(m)return;
+ const body=`Name: ${fn} ${$('ln').value}\nEmail: ${em}\nMobile: ${$('cc').value} ${$('ph').value}\nProperty: ${$('pp').value}\nRequest: ${$('iq').value}\n\n${$('ms').value}`;
+ $('form').style.display='none';$('done').style.display='block';
+ $('dt').textContent='';const p1=document.createElement('span');p1.textContent=`${fn}, thank you for your interest in ${$('pp').value}. To send your enquiry now, `;
+ const a=document.createElement('a');a.href='mailto:Hafeez@hholding.co.in?subject='+encodeURIComponent('Enquiry: '+$('pp').value)+'&body='+encodeURIComponent(body);a.textContent='email it to Hafeez@hholding.co.in';a.style.textDecoration='underline';
+ const p2=document.createElement('span');p2.textContent=' or WhatsApp +971 50 231 5976.';$('dt').append(p1,a,p2);$('done').focus()});
+addEventListener('hashchange',route);route();
 $('yr').textContent=new Date().getFullYear();
 }
 </script>

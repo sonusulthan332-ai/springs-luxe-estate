@@ -1,7 +1,7 @@
-# Springs Luxe Estate – H Holding Real Estate
+# H Holding Real Estate
 
-Demo project website for Springs Luxe Estate by H Holding Real Estate.
+Website for H Holding Real Estate: Pulse Jaddaf Hotel (Al Jaddaf, AED 135M), Bay Gate Tower (Business Bay, AED 1.5B) and the Springs Luxe Estate concept.
 
-Open `index.html` in a browser, or publish with GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
+Open `index.html`, or publish with GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
 
-Prices, dates and drive times marked * are sample figures.
+Photographs are illustrative. Figures come from the property brochures and are approximate.
